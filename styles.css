@@ -199,12 +199,13 @@ footer { min-height: 150px; padding: 36px 0; border-top: 1px solid var(--line); 
   .quick-facts div { min-width: 105px; }
 }
 
-.evidence-grid { display:grid; grid-template-columns:repeat(3,minmax(0,1fr)); gap:14px; margin-top:28px; }
+.evidence-grid { display:grid; grid-template-columns:repeat(4,minmax(0,1fr)); gap:14px; margin-top:28px; }
 .evidence-card { margin:0; min-width:0; overflow:hidden; border:1px solid var(--line); border-radius:11px; background:var(--panel); }
 .evidence-card img { display:block; width:100%; aspect-ratio:16/9; object-fit:cover; background:#08111c; }
 .evidence-card figcaption { display:grid; gap:3px; padding:12px 14px 14px; }
 .evidence-card figcaption strong { font-size:.86rem; }
 .evidence-card figcaption span { color:var(--muted); font-size:.75rem; }
 .evidence-note { max-width:780px; margin:17px auto 0; text-align:center; color:var(--soft); font-size:.78rem; }
+@media(max-width:1000px){.evidence-grid{grid-template-columns:repeat(3,minmax(0,1fr));}}
 @media(max-width:760px){.evidence-grid{grid-template-columns:repeat(2,minmax(0,1fr));}}
 @media(max-width:420px){.evidence-grid{grid-template-columns:1fr;}}
