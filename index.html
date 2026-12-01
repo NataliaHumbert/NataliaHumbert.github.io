@@ -102,126 +102,157 @@
 
     <section class="section" id="analog">
       <div class="section-kicker">04 <span>/</span> ANALOG ELECTRONICS & CIRCUIT DESIGN</div>
-      <div class="section-title-row"><h2>Analog design, simulation & hardware</h2><span class="section-note">PSpice · KEYSIGHT ADS · BENCH VALIDATION</span></div>
-
-      <div class="subsection-heading"><span class="subsection-number">A</span><div><p class="small-label">ELECTRONICS I · PHYSICAL LABS</p><h3>Three complete hardware labs: build → measure → explain</h3></div></div>
-      <div class="lab-case-list">
-        <article class="lab-case-study">
-          <div class="lab-case-head"><div><p class="small-label">LAB 3 · INTRODUCTION TO OPERATIONAL AMPLIFIERS</p><h3>µA741 comparators, amplifiers & oscillator</h3></div><span class="lab-badge">HARDWARE + OSCILLOSCOPE</span></div>
-          <div class="lab-case-body">
-            <div class="lab-copy">
-              <p>Built four different µA741 configurations on a breadboard: a comparator, an inverting amplifier, a two-stage non-inverting amplifier, and a self-oscillating square-wave generator. The lab connected resistor ratios, feedback, reference voltages, and RC timing directly to measured circuit behavior.</p>
-              <div class="metric-strip"><div><strong>63 V/V</strong><span>Target two-stage gain</span></div><div><strong>1.60 Vpp</strong><span>Measured amplifier output</span></div><div><strong>26.8 mVpp</strong><span>Measured amplifier input</span></div><div><strong>143.2 Hz</strong><span>Measured oscillator</span></div></div>
-              <div class="lab-facts"><div><strong>Comparator testing</strong><span>Changed Vref through 0 V, 2 V, and 3.5 V and observed the switching window move as expected.</span></div><div><strong>Amplifier verification</strong><span>Used the oscilloscope to compare input/output amplitude and phase for the inverting and cascaded non-inverting stages.</span></div><div><strong>Oscillator result</strong><span>Designed for 140 Hz and measured 143.2 Hz, a 2.29% difference.</span></div></div>
-            </div>
-            <a class="lab-board-link" href="assets/labs/e1_lab3.jpg" target="_blank" rel="noopener noreferrer"><img src="assets/labs/e1_lab3.jpg" alt="Electronics I Lab 3 hardware, amplifier waveform, and square-wave generator evidence"><span>Open full-resolution lab evidence ↗</span></a>
-          </div>
-        </article>
-
-        <article class="lab-case-study">
-          <div class="lab-case-head"><div><p class="small-label">LAB 4 · DIODE CIRCUITS</p><h3>Voltage doubler, limiter & rectifier filtering</h3></div><span class="lab-badge">POWER CONDITIONING</span></div>
-          <div class="lab-case-body">
-            <div class="lab-copy">
-              <p>Characterized silicon and germanium diode behavior, then built voltage-doubling, limiting, LED, half-wave, and full-wave rectifier circuits. The work showed how load resistance, diode drop, rectification topology, and filter capacitance change the real output.</p>
-              <div class="metric-strip"><div><strong>19.03 V</strong><span>Doubler, open circuit</span></div><div><strong>7.67 V</strong><span>Doubler with 330 Ω load</span></div><div><strong>10.4 → 1.14 Vpp</strong><span>Limiter input → output</span></div><div><strong>≈4.21 V</strong><span>Filtered full-wave DC</span></div></div>
-              <div class="lab-facts"><div><strong>Load regulation</strong><span>The voltage doubler's large drop under load demonstrated the effect of finite source impedance and capacitor discharge.</span></div><div><strong>Clipping behavior</strong><span>The limiter clipped near +0.580 V and −0.560 V, consistent with forward-biased diode behavior.</span></div><div><strong>Ripple control</strong><span>Compared rectified waveforms and showed the larger 100 µF filter capacitor produced substantially smoother DC.</span></div></div>
-            </div>
-            <a class="lab-board-link" href="assets/labs/e1_lab4.jpg" target="_blank" rel="noopener noreferrer"><img src="assets/labs/e1_lab4.jpg" alt="Electronics I Lab 4 diode and rectifier hardware with measured waveforms"><span>Open full-resolution lab evidence ↗</span></a>
-          </div>
-        </article>
-
-        <article class="lab-case-study">
-          <div class="lab-case-head"><div><p class="small-label">LAB 5 · BJT / MOSFET PROPERTIES & CIRCUITS</p><h3>CE/CC amplifier, frequency response & CMOS ring oscillator</h3></div><span class="lab-badge">PSPICE + HARDWARE</span></div>
-          <div class="lab-case-body">
-            <div class="lab-copy">
-              <p>Modeled and built a two-stage BJT amplifier using a common-emitter gain stage followed by a common-collector buffer. Verified DC bias against PSpice, measured AC gain across frequency, and then built a three-stage CMOS ring oscillator using a CD4007 array.</p>
-              <div class="metric-strip"><div><strong>38.12 dB</strong><span>Measured gain at 5 kHz</span></div><div><strong>38–39 dB</strong><span>Measured midband gain</span></div><div><strong>29.43 dB</strong><span>Gain at 5.3 MHz</span></div><div><strong>1.570 MHz</strong><span>Ring-oscillator frequency</span></div></div>
-              <div class="lab-facts"><div><strong>Bias agreement</strong><span>Hardware values closely matched PSpice: VB 3.03 V vs. 3.033 V, VE 2.36 V vs. 2.364 V, and VC 4.21 V vs. 4.127 V.</span></div><div><strong>Frequency response</strong><span>Gain stayed near 38–39 dB through 550 kHz, then rolled off as transistor/circuit capacitances became significant.</span></div><div><strong>Small-signal model</strong><span>The h-parameter model predicted 44.83 dB gain, useful but higher than the measured 38–39 dB because real loading and component variation were not fully captured.</span></div></div>
-            </div>
-            <a class="lab-board-link" href="assets/labs/e1_lab5.jpg" target="_blank" rel="noopener noreferrer"><img src="assets/labs/e1_lab5.jpg" alt="Electronics I Lab 5 BJT amplifier measurement and CMOS ring oscillator evidence"><span>Open full-resolution lab evidence ↗</span></a>
-          </div>
-        </article>
+      <div class="section-title-row">
+        <h2>Design it. Build it.<br>Measure what actually happened.</h2>
+        <span class="section-note">PSPICE · KEYSIGHT ADS · BENCH VALIDATION</span>
       </div>
+      <p class="section-intro">This section is intentionally evidence-heavy. Each laboratory project pairs the engineering write-up with the original breadboard, oscilloscope, spectrum, or network-analyzer evidence from the report.</p>
 
-      <div class="subsection-heading subsection-gap"><span class="subsection-number">B</span><div><p class="small-label">PSPICE DESIGN STUDIES</p><h3>Seven analytical and simulation projects</h3></div></div>
-      <div class="project-grid">
-        <article class="project-card compact-card"><div class="project-topline"><span>01 / AMPLIFICATION</span><span class="project-mark">PSpice</span></div><h3>Two-stage inverting op-amp</h3><p>Designed cascaded µA741 stages with gains of −7 and −9 for a target net gain of +63 V/V. Simulated gain: <b>62.965 V/V</b>.</p></article>
-        <article class="project-card compact-card"><div class="project-topline"><span>02 / LEVEL SHIFTING</span><span class="project-mark">PSpice</span></div><h3>Inverting level-shifting amplifier</h3><p>Mapped an input range of −3.5 V to +3.5 V to a target output range of −4 V to +7 V. Simulated output peaks: <b>−3.9984 V and +6.9973 V</b>.</p></article>
-        <article class="project-card compact-card"><div class="project-topline"><span>03 / FILTER DESIGN</span><span class="project-mark">PSpice</span></div><h3>Active low-pass filter for noise separation</h3><p>Designed to preserve a 140 Hz signal while suppressing a 45 kHz noise component. Designed cutoff: approximately 280 Hz; simulated −3 dB cutoff: <b>281.634 Hz</b>; gain at 45.749 kHz: <b>−43.936 dB</b>.</p></article>
-        <article class="project-card compact-card"><div class="project-topline"><span>04 / SIGNAL CONDITIONING</span><span class="project-mark">PSpice</span></div><h3>Three-stage analog signal chain</h3><p>Analyzed a non-inverting amplifier, voltage-follower buffer, and inverting low-pass stage. The buffer preserved the first-stage signal at approximately 0.8 V; the final stage produced a similar magnitude with inverted polarity.</p></article>
-        <article class="project-card compact-card"><div class="project-topline"><span>05 / DC NETWORKS</span><span class="project-mark">PSpice</span></div><h3>Diode & Zener network analysis</h3><p>Compared hand-calculated node voltages and branch currents with PSpice device models. Example: V1 = 15.35 V analytical vs. 15.37 V simulated; Zener current = 16.67 mA vs. 16.56 mA.</p></article>
-        <article class="project-card compact-card"><div class="project-topline"><span>06–07 / POWER</span><span class="project-mark">PSpice</span></div><h3>Rectifier filters & voltage regulation</h3><p>Designed half-wave and full-wave filters for less than 0.8 Vpp ripple: simulated ripple was 0.717 Vpp and 0.624 Vpp. A center-tapped full-wave design produced 0.244 Vpp against a 0.218 Vpp analytical prediction.</p></article>
-      </div>
+      <div class="subsection-heading"><span class="subsection-number">A</span><div><p class="small-label">ELECTRONICS I · PHYSICAL LABS</p><h3>Foundational analog hardware</h3></div></div>
 
-      <div class="subsection-heading subsection-gap"><span class="subsection-number">C</span><div><p class="small-label">ELECTRONICS II · ADVANCED DESIGN SYSTEM</p><h3>Four ADS design studies</h3></div></div>
-      <div class="project-grid ads-grid">
-        <article class="project-card project-featured">
-          <div class="project-topline"><span>ADS HW1 / ROBUST DESIGN & YIELD ANALYSIS</span><span class="project-mark">CE + CC</span></div>
-          <h3>Common-emitter amplifier with common-collector buffering</h3>
-          <p>Designed a common-emitter amplifier for approximately −69 V/V gain, minimum 13 kΩ input resistance, and operation over the specified frequency range. The nominal CE design met its electrical requirements, but tolerance analysis exposed its sensitivity to load variation.</p>
-          <div class="metric-strip"><div><strong>0%</strong><span>CE-only yield / 100 trials</span></div><div><strong>69%</strong><span>CE + CC yield / 100 trials</span></div><div><strong>71.357 V/V</strong><span>Buffered gain at 5 kHz</span></div></div>
-          <p class="fine-print">Added a common-collector buffer with approximately 0.997 V/V gain and calculated input resistance near 43.76 kΩ. The buffer isolated the CE stage from large external load-resistance variation and improved simulated yield without materially changing gain.</p>
-        </article>
-        <article class="project-card">
-          <div class="project-topline"><span>ADS HW2 / DIFFERENTIAL AMPLIFIER</span><span class="project-mark">BJT</span></div>
-          <h3>Current mirrors, active loads & Widlar source</h3>
-          <p>Analyzed and simulated a BJT differential amplifier using 2N3904 NPN and 2N3906 PNP transistors. Compared analytical bias calculations with ADS harmonic-balance results and evaluated differential gain, common-mode gain, and input resistance.</p>
-          <div class="metric-strip"><div><strong>752 V/V</strong><span>Simulated differential gain</span></div><div><strong>2.02 MΩ</strong><span>Input resistance</span></div><div><strong>0.00175 V/V</strong><span>Common-mode gain</span></div></div>
-          <p class="fine-print">A 4 V common-mode input produced approximately 7 mV at the output. The simulated input resistance was 2.02 MΩ versus 2.17 MΩ analytically; the differential gain exceeded the 600 V/V design minimum.</p>
-        </article>
-        <article class="project-card">
-          <div class="project-topline"><span>ADS HW3 / MULTISTAGE AMPLIFIER</span><span class="project-mark">CASCODE</span></div>
-          <h3>Cascode optimization of a four-stage op-amp</h3>
-          <p>Evaluated a four-stage operational amplifier, identified bandwidth limitations, and converted the second differential stage to a cascode configuration. Adjusted bias conditions and R5 to keep transistors in the intended operating region and meet the DC output-offset requirement.</p>
-          <div class="metric-strip"><div><strong>10.13 → 21.45 MHz</strong><span>Isolated stage-2 bandwidth</span></div><div><strong>136.2 → 349.0 kHz</strong><span>Overall bandwidth</span></div><div><strong>2.03 mV</strong><span>Final output offset</span></div></div>
-          <p class="fine-print">Overall bandwidth improved by 156.2% while gain changed from 80.103 dB to 79.528 dB. The isolated cascode stage gained 111.75% bandwidth; reintegration showed the importance of interstage loading.</p>
-        </article>
-        <article class="project-card project-featured">
-          <div class="project-topline"><span>ADS HW4 / FEEDBACK AMPLIFIERS</span><span class="project-mark">STABILITY</span></div>
-          <h3>Five-stage amplifier with dominant-pole compensation</h3>
-          <p>Analyzed a high-gain five-stage amplifier and demonstrated why open-loop gain alone does not guarantee stable closed-loop operation. The uncompensated amplifier had a negative phase margin and sustained oscillation after feedback was applied. Designed and simulated a dominant-pole compensation network to stabilize the closed-loop system.</p>
-          <div class="metric-strip"><div><strong>533,089 V/V</strong><span>Open-loop gain</span></div><div><strong>−177.144°</strong><span>Uncompensated phase margin</span></div><div><strong>17.13 µF</strong><span>Compensation capacitor</span></div><div><strong>63.451°</strong><span>Compensated phase margin</span></div></div>
-          <p class="fine-print">The uncompensated transient response oscillated at 7.304 Vpp. Compensation shifted crossover from 26.44 MHz to 76.64 kHz; the compensated amplifier achieved 20 V/V closed-loop gain, 114.8 kHz bandwidth, and a damped transient response that settled near 108.3 mV after 15–20 µs without sustained oscillation.</p>
-        </article>
-      </div>
+      <article class="case-study">
+        <div class="case-copy">
+          <div class="project-topline"><span>LAB 3 / OPERATIONAL AMPLIFIERS</span><span class="project-mark">µA741</span></div>
+          <h3>Comparator, amplifier chain & square-wave generator</h3>
+          <p>Built four different µA741 configurations to show how the same device can compare, invert, amplify, and self-oscillate. The lab included a voltage comparator, an inverting amplifier, a two-stage non-inverting amplifier, and an op-amp relaxation oscillator.</p>
+          <ul class="case-points">
+            <li>Comparator behavior was tested at <b>Vref = 0 V, 2 V, and 3.5 V</b> to verify threshold-dependent switching.</li>
+            <li>The two-stage non-inverting amplifier split the target gain of <b>63 V/V</b> into two cascaded gain stages.</li>
+            <li>The square-wave generator was designed for <b>140 Hz</b> and measured <b>143.2 Hz</b>, a 2.29% difference.</li>
+          </ul>
+          <div class="tag-row"><span>741 op-amp</span><span>Comparator</span><span>Negative feedback</span><span>Oscillator</span><span>Oscilloscope</span></div>
+        </div>
+        <a class="case-media" href="assets/e1-lab3-opamps.jpg" target="_blank" rel="noopener noreferrer">
+          <img src="assets/e1-lab3-opamps.jpg" alt="Electronics I Lab 3 showing the breadboarded 741 op-amp circuit, measured amplifier waveform, and 143.2 Hz square-wave generator output." loading="lazy">
+          <span>Original lab evidence · click to open full size ↗</span>
+        </a>
+      </article>
 
-      <div class="subsection-heading subsection-gap"><span class="subsection-number">D</span><div><p class="small-label">ELECTRONICS II · PHYSICAL LABORATORY BUILDS</p><h3>ADS prediction compared against real hardware</h3></div></div>
-      <div class="lab-case-list">
-        <article class="lab-case-study">
-          <div class="lab-case-head"><div><p class="small-label">LAB 1 · DC-COUPLED WIDEBAND AMPLIFIER</p><h3>Two-stage high-gain BJT amplifier</h3></div><span class="lab-badge">ADS + ANALOG DISCOVERY</span></div>
-          <div class="lab-case-body">
-            <div class="lab-copy">
-              <p>Simulated and physically built a two-stage DC-coupled wideband amplifier using 2N3904 BJTs. Verified DC operating points, transient amplification, and frequency response, then debugged a noise-sensitive measurement setup to obtain a stable network-analyzer sweep.</p>
-              <div class="metric-strip"><div><strong>1,240 V/V</strong><span>ADS gain</span></div><div><strong>1,107 V/V</strong><span>Measured gain</span></div><div><strong>154.35 Hz</strong><span>Measured lower cutoff</span></div><div><strong>≈708 kHz</strong><span>Measured upper cutoff</span></div><div><strong>707.85 kHz</strong><span>Measured bandwidth</span></div></div>
-              <div class="lab-facts"><div><strong>Design requirement</strong><span>Both simulation and hardware exceeded the 700 V/V minimum gain requirement.</span></div><div><strong>Debugging</strong><span>Moved the excitation point and added a 330 Ω series resistor to stabilize the network-analyzer measurement.</span></div><div><strong>Engineering comparison</strong><span>The remaining difference between ADS and hardware reflects device variation, parasitics, wiring, and instrumentation effects.</span></div></div>
-            </div>
-            <a class="lab-board-link" href="assets/labs/e2_lab1.jpg" target="_blank" rel="noopener noreferrer"><img src="assets/labs/e2_lab1.jpg" alt="Electronics II Lab 1 amplifier hardware, transient response, and measured frequency response"><span>Open full-resolution lab evidence ↗</span></a>
-          </div>
-        </article>
+      <article class="case-study reverse">
+        <div class="case-copy">
+          <div class="project-topline"><span>LAB 4 / DIODE CIRCUITS</span><span class="project-mark">RECTIFICATION</span></div>
+          <h3>Voltage doubling, limiting & AC-to-DC conversion</h3>
+          <p>Characterized real diode behavior and then used the devices in practical signal- and power-conditioning circuits: a voltage doubler, limiter, LED circuit, half-wave rectifier, and full-wave rectifier with smoothing capacitors.</p>
+          <ul class="case-points">
+            <li>The voltage doubler produced <b>19.03 V</b> open-circuit and <b>7.67 V</b> with a 330 Ω load, demonstrating load regulation.</li>
+            <li>The limiter reduced an approximately <b>10.4 Vpp</b> input to <b>1.14 Vpp</b>, clipping near +0.580 V and −0.560 V.</li>
+            <li>The larger <b>100 µF</b> full-wave filter produced a visibly smoother DC output around <b>4.21 V</b>.</li>
+          </ul>
+          <div class="tag-row"><span>Silicon / germanium diodes</span><span>Rectifiers</span><span>Filtering</span><span>DMM</span><span>Oscilloscope</span></div>
+        </div>
+        <a class="case-media" href="assets/e1-lab4-diodes.jpg" target="_blank" rel="noopener noreferrer">
+          <img src="assets/e1-lab4-diodes.jpg" alt="Electronics I Lab 4 showing diode rectifier hardware, oscilloscope waveform, and filtered full-wave output." loading="lazy">
+          <span>Original lab evidence · click to open full size ↗</span>
+        </a>
+      </article>
 
-        <article class="lab-case-study">
-          <div class="lab-case-head"><div><p class="small-label">LAB 2 · FOURTH-ORDER ACTIVE BAND-PASS FILTER</p><h3>Cascaded Sallen-Key filter</h3></div><span class="lab-badge">ADS + HARDWARE</span></div>
-          <div class="lab-case-body">
-            <div class="lab-copy">
-              <p>Designed, simulated, and built a cascaded two-stage Sallen-Key active band-pass filter using µA741 op-amps. Compared the ADS passband with oscilloscope and network-analyzer measurements to quantify how the physical circuit departed from the ideal model.</p>
-              <div class="metric-strip"><div><strong>15.05 kHz</strong><span>ADS center frequency</span></div><div><strong>≈15.00 kHz</strong><span>Measured center</span></div><div><strong>21.726 dB</strong><span>ADS peak gain</span></div><div><strong>21.28 dB</strong><span>Measured peak gain</span></div><div><strong>15.94 kHz</strong><span>Measured bandwidth</span></div></div>
-              <div class="lab-facts"><div><strong>Measured cutoffs</strong><span>Approximately 9.245 kHz and 25.18 kHz.</span></div><div><strong>Strong agreement</strong><span>Center frequency and peak gain tracked ADS very closely even though the measured bandwidth was broader.</span></div><div><strong>Nonideal effects</strong><span>Component tolerances, µA741 bandwidth, wiring, and measurement setup explain the differences from ideal simulation.</span></div></div>
-            </div>
-            <a class="lab-board-link" href="assets/labs/e2_lab2.jpg" target="_blank" rel="noopener noreferrer"><img src="assets/labs/e2_lab2.jpg" alt="Electronics II Lab 2 active filter hardware, waveform, and network analyzer response"><span>Open full-resolution lab evidence ↗</span></a>
-          </div>
-        </article>
+      <article class="case-study">
+        <div class="case-copy">
+          <div class="project-topline"><span>LAB 5 / TRANSISTORS</span><span class="project-mark">BJT + CMOS</span></div>
+          <h3>Two-stage BJT amplifier & CMOS ring oscillator</h3>
+          <p>Moved from device properties into a complete transistor signal path: a common-emitter gain stage feeding a common-collector buffer, followed by a separate three-stage CMOS ring-oscillator build using a CD4007 array.</p>
+          <ul class="case-points">
+            <li>Measured midband gain was <b>38.12 dB at 5 kHz</b>.</li>
+            <li>At <b>5.3 MHz</b>, gain fell to <b>29.43 dB</b>, showing the amplifier's high-frequency limitation.</li>
+            <li>The physical CMOS ring oscillator generated a continuous waveform at <b>1.57 MHz</b>.</li>
+          </ul>
+          <div class="tag-row"><span>2N3904</span><span>Common emitter</span><span>Emitter follower</span><span>CD4007</span><span>Frequency response</span></div>
+        </div>
+        <a class="case-media" href="assets/e1-lab5-bjt-cmos.jpg" target="_blank" rel="noopener noreferrer">
+          <img src="assets/e1-lab5-bjt-cmos.jpg" alt="Electronics I Lab 5 showing transistor and CMOS hardware, measured amplifier waveform, and 1.57 MHz ring-oscillator output." loading="lazy">
+          <span>Original lab evidence · click to open full size ↗</span>
+        </a>
+      </article>
 
-        <article class="lab-case-study">
-          <div class="lab-case-head"><div><p class="small-label">LAB 3 · COLPITTS OSCILLATOR & CLASS C AMPLIFIER</p><h3>Oscillation, nonlinear amplification & harmonic analysis</h3></div><span class="lab-badge">RF / SPECTRUM</span></div>
-          <div class="lab-case-body">
-            <div class="lab-copy">
-              <p>Simulated and built a transistor-based Colpitts oscillator followed by a Class C amplifier. Used time-domain measurements and spectrum analysis to compare resonance, oscillation frequency, and harmonic generation across theory, ADS, and hardware.</p>
-              <div class="metric-strip"><div><strong>2.251 MHz</strong><span>Theoretical oscillation</span></div><div><strong>2.233 MHz</strong><span>ADS oscillation</span></div><div><strong>2.2424 MHz</strong><span>Measured fundamental</span></div><div><strong>0.38%</strong><span>Measured vs. theory difference</span></div></div>
-              <div class="lab-facts"><div><strong>Harmonics observed</strong><span>Approximately 4.4836 MHz, 6.7261 MHz, and 8.9685 MHz.</span></div><div><strong>Fourier verification</strong><span>Also evaluated a 100 kHz square wave and observed the fundamental plus odd harmonics with decreasing amplitude.</span></div><div><strong>System insight</strong><span>The lab connected positive feedback and resonance in the oscillator with nonlinear conduction and harmonic generation in the Class C stage.</span></div></div>
-            </div>
-            <a class="lab-board-link" href="assets/labs/e2_lab3.jpg" target="_blank" rel="noopener noreferrer"><img src="assets/labs/e2_lab3.jpg" alt="Electronics II Lab 3 Colpitts oscillator hardware, measured waveform, and spectrum"><span>Open full-resolution lab evidence ↗</span></a>
-          </div>
-        </article>
+      <div class="subsection-heading subsection-gap"><span class="subsection-number">B</span><div><p class="small-label">ELECTRONICS II · KEYSIGHT ADS DESIGN STUDIES</p><h3>Robust design, differential amplification, bandwidth & stability</h3></div></div>
+
+      <article class="case-study ads-case">
+        <div class="case-copy">
+          <div class="project-topline"><span>ADS HW1 / YIELD ANALYSIS</span><span class="project-mark">CE + CC</span></div>
+          <h3>Turning a nominal amplifier into a robust design</h3>
+          <p>The original common-emitter amplifier met its nominal electrical targets but failed under component/load variation. I added a common-collector buffer to isolate the gain stage from the external load and reran the tolerance analysis.</p>
+          <div class="result-row"><div><strong>0%</strong><span>CE-only yield</span></div><div><strong>69%</strong><span>Buffered yield</span></div><div><strong>71.357 V/V</strong><span>Gain near 5 kHz</span></div></div>
+          <p class="fine-print">100 randomized trials were used for the yield comparison. The buffer preserved the intended gain while reducing sensitivity to load-resistance variation.</p>
+        </div>
+        <a class="case-media" href="assets/ads-hw1-yield.jpg" target="_blank" rel="noopener noreferrer"><img src="assets/ads-hw1-yield.jpg" alt="ADS Homework 1 with common-emitter and buffered amplifier schematics, gain response, and yield analysis." loading="lazy"><span>ADS schematic + yield evidence ↗</span></a>
+      </article>
+
+      <article class="case-study reverse ads-case">
+        <div class="case-copy">
+          <div class="project-topline"><span>ADS HW2 / DIFFERENTIAL AMPLIFIER</span><span class="project-mark">ACTIVE LOADS</span></div>
+          <h3>High-gain BJT differential amplifier</h3>
+          <p>Analyzed and simulated a BJT differential amplifier using current mirrors, active loads, and a Widlar current source. Analytical bias predictions were checked against ADS harmonic-balance results before differential and common-mode performance were evaluated.</p>
+          <div class="result-row"><div><strong>752 V/V</strong><span>Differential gain</span></div><div><strong>2.02 MΩ</strong><span>Input resistance</span></div><div><strong>0.00175 V/V</strong><span>Common-mode gain</span></div></div>
+          <p class="fine-print">A 4 V common-mode input produced only about 7 mV at the output, while a 1 mV differential input produced approximately 0.752 V.</p>
+        </div>
+        <a class="case-media" href="assets/ads-hw2-differential.jpg" target="_blank" rel="noopener noreferrer"><img src="assets/ads-hw2-differential.jpg" alt="ADS Homework 2 showing differential-amplifier schematics and differential versus common-mode verification." loading="lazy"><span>ADS differential-amplifier evidence ↗</span></a>
+      </article>
+
+      <article class="case-study ads-case">
+        <div class="case-copy">
+          <div class="project-topline"><span>ADS HW3 / CASCODE OPTIMIZATION</span><span class="project-mark">MILLER EFFECT</span></div>
+          <h3>More than doubling stage bandwidth with a cascode</h3>
+          <p>Reworked the second differential stage of a four-stage op-amp into a cascode configuration to reduce Miller-effect limitations, then reintegrated the stage and quantified what happened to the full amplifier.</p>
+          <div class="result-row"><div><strong>10.13 → 21.45 MHz</strong><span>Stage-2 bandwidth</span></div><div><strong>136.2 → 349.0 kHz</strong><span>Overall bandwidth</span></div><div><strong>79.528 dB</strong><span>Final overall gain</span></div></div>
+          <p class="fine-print">The isolated stage improved by 111.75%; the complete amplifier improved bandwidth by 156.2% while preserving nearly the same gain. Final output offset was approximately 2.03 mV.</p>
+        </div>
+        <a class="case-media" href="assets/ads-hw3-cascode.jpg" target="_blank" rel="noopener noreferrer"><img src="assets/ads-hw3-cascode.jpg" alt="ADS Homework 3 showing the cascode differential stage and bandwidth plots including the 349 kHz overall response." loading="lazy"><span>ADS cascode schematic + bandwidth evidence ↗</span></a>
+      </article>
+
+      <article class="case-study reverse ads-case">
+        <div class="case-copy">
+          <div class="project-topline"><span>ADS HW4 / FEEDBACK STABILITY</span><span class="project-mark">DOMINANT-POLE COMPENSATION</span></div>
+          <h3>Diagnosing instability and designing compensation</h3>
+          <p>A five-stage amplifier exceeded the open-loop gain requirement but became unstable when the feedback network was applied. I used crossover frequency and phase response to predict the instability, verified sustained oscillation in transient simulation, then designed dominant-pole compensation.</p>
+          <div class="result-row"><div><strong>−177.144°</strong><span>Initial phase margin</span></div><div><strong>17.13 µF</strong><span>Compensation capacitor</span></div><div><strong>63.451°</strong><span>Compensated phase margin</span></div><div><strong>114.8 kHz</strong><span>Closed-loop bandwidth</span></div></div>
+          <p class="fine-print">Crossover shifted from 26.44 MHz to 76.64 kHz. The compensated closed-loop amplifier achieved 20 V/V gain and a damped transient response that settled without sustained oscillation.</p>
+        </div>
+        <a class="case-media" href="assets/ads-hw4-compensation.jpg" target="_blank" rel="noopener noreferrer"><img src="assets/ads-hw4-compensation.jpg" alt="ADS Homework 4 showing uncompensated magnitude and oscillation plus compensated phase margin and transient settling." loading="lazy"><span>ADS stability + compensation evidence ↗</span></a>
+      </article>
+
+      <div class="subsection-heading subsection-gap"><span class="subsection-number">C</span><div><p class="small-label">ELECTRONICS II · PHYSICAL LABS</p><h3>ADS predictions versus real hardware</h3></div></div>
+
+      <article class="case-study">
+        <div class="case-copy">
+          <div class="project-topline"><span>LAB 1 / WIDEBAND AMPLIFIER</span><span class="project-mark">2N3904</span></div>
+          <h3>DC-coupled high-gain BJT amplifier</h3>
+          <p>Simulated and physically built a two-stage DC-coupled wideband amplifier, then verified DC bias, transient gain, and frequency response. A noisy/unstable measurement setup required debugging before the final network-analyzer sweep could be trusted.</p>
+          <div class="result-row"><div><strong>1,107 V/V</strong><span>Measured gain</span></div><div><strong>1,240 V/V</strong><span>ADS gain</span></div><div><strong>154.35 Hz</strong><span>Lower cutoff</span></div><div><strong>708 kHz</strong><span>Upper cutoff</span></div></div>
+          <p class="fine-print">Final measured bandwidth was approximately 707.85 kHz. The stabilized sweep used a changed excitation point and a 330 Ω series resistor.</p>
+        </div>
+        <a class="case-media" href="assets/e2-lab1-wideband.jpg" target="_blank" rel="noopener noreferrer"><img src="assets/e2-lab1-wideband.jpg" alt="Electronics II Lab 1 showing the physical wideband BJT amplifier, measured transient gain, and measured frequency response." loading="lazy"><span>Hardware + measured response ↗</span></a>
+      </article>
+
+      <article class="case-study reverse">
+        <div class="case-copy">
+          <div class="project-topline"><span>LAB 2 / ACTIVE FILTER</span><span class="project-mark">SALLEN–KEY</span></div>
+          <h3>Fourth-order active band-pass filter</h3>
+          <p>Built a cascaded two-stage Sallen-Key active band-pass filter using µA741 op-amps and compared the physical passband against the ADS design.</p>
+          <div class="result-row"><div><strong>15.05 kHz</strong><span>ADS center</span></div><div><strong>≈15 kHz</strong><span>Measured center</span></div><div><strong>21.28 dB</strong><span>Measured peak gain</span></div><div><strong>15.94 kHz</strong><span>Measured bandwidth</span></div></div>
+          <p class="fine-print">Experimental cutoffs were approximately 9.245 kHz and 25.18 kHz. ADS predicted 21.726 dB peak gain, showing close agreement at the passband center.</p>
+        </div>
+        <a class="case-media" href="assets/e2-lab2-bandpass.jpg" target="_blank" rel="noopener noreferrer"><img src="assets/e2-lab2-bandpass.jpg" alt="Electronics II Lab 2 showing active band-pass filter hardware, measured waveform, and network-analyzer response." loading="lazy"><span>Hardware + network-analyzer evidence ↗</span></a>
+      </article>
+
+      <article class="case-study">
+        <div class="case-copy">
+          <div class="project-topline"><span>LAB 3 / OSCILLATOR & CLASS C</span><span class="project-mark">RF / SPECTRUM</span></div>
+          <h3>Colpitts oscillator, Class C amplifier & harmonics</h3>
+          <p>Simulated and built a transistor-based Colpitts oscillator followed by a Class C amplifier. The project tied resonance and positive feedback to time-domain oscillation, then used frequency-domain measurements to examine nonlinear harmonic generation.</p>
+          <div class="result-row"><div><strong>2.251 MHz</strong><span>Theoretical</span></div><div><strong>2.233 MHz</strong><span>ADS</span></div><div><strong>2.2424 MHz</strong><span>Measured fundamental</span></div></div>
+          <p class="fine-print">The measured fundamental was only about 0.38% from theory. Harmonics were observed near 4.4836, 6.7261, and 8.9685 MHz.</p>
+        </div>
+        <a class="case-media" href="assets/e2-lab3-colpitts.jpg" target="_blank" rel="noopener noreferrer"><img src="assets/e2-lab3-colpitts.jpg" alt="Electronics II Lab 3 showing Colpitts oscillator and Class C hardware, measured oscillator waveform, and spectrum with harmonics." loading="lazy"><span>Hardware + spectrum evidence ↗</span></a>
+      </article>
+
+      <div class="subsection-heading subsection-gap"><span class="subsection-number">D</span><div><p class="small-label">ADDITIONAL PSPICE DESIGN WORK</p><h3>More circuit-design depth</h3></div></div>
+      <div class="mini-project-grid">
+        <article><strong>Two-stage inverting amplifier</strong><span>Target +63 V/V overall gain; PSpice produced 62.965 V/V.</span></article>
+        <article><strong>Level-shifting amplifier</strong><span>Mapped ±3.5 V input to approximately −4 V to +7 V output.</span></article>
+        <article><strong>Active low-pass filter</strong><span>281.634 Hz simulated cutoff; approximately −43.936 dB gain at 45.749 kHz noise frequency.</span></article>
+        <article><strong>Three-stage signal conditioner</strong><span>Non-inverting gain, buffering, and inverting low-pass stages verified through transient simulation.</span></article>
+        <article><strong>Diode & Zener network</strong><span>Analytical node/current predictions closely matched PSpice device-model results.</span></article>
+        <article><strong>Rectifier filter design</strong><span>Half-wave and full-wave ripple of approximately 0.717 Vpp and 0.624 Vpp.</span></article>
       </div>
     </section>
 
