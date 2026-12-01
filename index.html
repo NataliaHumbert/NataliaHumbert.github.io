@@ -258,46 +258,89 @@
 
     <section class="section" id="communications">
       <div class="section-kicker">05 <span>/</span> COMMUNICATIONS & SIGNAL PROCESSING</div>
-      <div class="section-title-row"><h2>Modulation, transmission & recovery</h2><span class="section-note">TIMS · PICOSCOPE · SPECTRUM ANALYSIS</span></div>
-      <p class="section-intro">Five communications-system hardware projects using TIMS telecommunications modules, PicoScope, time-domain waveforms, and frequency-domain measurements. The work focused on building the modulation/demodulation paths and verifying what the signals did—not just describing the theory.</p>
-      <div class="project-grid">
-        <article class="project-card">
-          <div class="project-topline"><span>01 / AM</span><span class="project-mark">ENVELOPE DETECTION</span></div>
-          <h3>Conventional AM & envelope detection</h3>
-          <p>Generated a 100 kHz carrier and adjusted the DC level to examine under-modulation, 100% modulation, and over-modulation. Used spectral analysis and diode/envelope detection to recover the message and observe distortion under over-modulation.</p>
-          <div class="metric-strip"><div><strong>P = 5.23 V</strong><span>100% case</span></div><div><strong>Q = 0 V</strong><span>100% case</span></div><div><strong>61.4%</strong><span>Measured nominal 60% case</span></div></div>
-        
-          <a class="inline-lab-figure" href="assets/labs/comms_lab1.jpg" target="_blank" rel="noopener noreferrer"><img src="assets/labs/comms_lab1.jpg" alt="AM modulation hardware and waveform evidence" loading="lazy"><span>Open full-resolution lab evidence ↗</span></a></article>
-        <article class="project-card">
-          <div class="project-topline"><span>02 / DSB-SC</span><span class="project-mark">PRODUCT DEMODULATION</span></div>
-          <h3>Suppressed-carrier modulation & coherent recovery</h3>
-          <p>Generated double-sideband suppressed-carrier modulation using multiplication, then recovered the message through coherent product demodulation. Verified suppressed-carrier behavior and compared the recovered signal with the original message.</p>
-          <div class="metric-strip"><div><strong>98 kHz</strong><span>Lower sideband</span></div><div><strong>100 kHz</strong><span>Carrier reference</span></div><div><strong>102 kHz</strong><span>Upper sideband</span></div></div>
-        
-          <a class="inline-lab-figure" href="assets/labs/comms_lab2.jpg" target="_blank" rel="noopener noreferrer"><img src="assets/labs/comms_lab2.jpg" alt="DSB-SC generation, spectrum, and demodulation evidence" loading="lazy"><span>Open full-resolution lab evidence ↗</span></a></article>
-        <article class="project-card">
-          <div class="project-topline"><span>03 / SSB</span><span class="project-mark">PHASING METHOD</span></div>
-          <h3>Single-sideband transmitter & receiver</h3>
-          <p>Built a phasing-method SSB system using quadrature phase splitting, multipliers, phase adjustment, gain balancing, summation, and filtering. Produced and recovered both lower- and upper-sideband signals.</p>
-          <div class="metric-strip"><div><strong>≈1%</strong><span>Path amplitude balance</span></div><div><strong>USB + LSB</strong><span>Both sidebands verified</span></div></div>
-        
-          <a class="inline-lab-figure" href="assets/labs/comms_lab3.jpg" target="_blank" rel="noopener noreferrer"><img src="assets/labs/comms_lab3.jpg" alt="SSB phasing transmitter and receiver evidence" loading="lazy"><span>Open full-resolution lab evidence ↗</span></a></article>
-        <article class="project-card">
-          <div class="project-topline"><span>04 / FM GENERATION</span><span class="project-mark">VCO CALIBRATION</span></div>
-          <h3>VCO-based FM generation & calibration</h3>
-          <p>Generated FM around a 100 kHz center frequency and characterized the VCO over multiple DC input levels. Used linear calibration fits to quantify voltage-to-frequency sensitivity and understand frequency deviation.</p>
-          <div class="metric-strip"><div><strong>−3.7052 kHz/V</strong><span>Lower gain setting</span></div><div><strong>−13.011 kHz/V</strong><span>Higher gain setting</span></div><div><strong>0.9995 / 0.9992</strong><span>Calibration R²</span></div></div>
-        
-          <a class="inline-lab-figure" href="assets/labs/comms_lab4.jpg" target="_blank" rel="noopener noreferrer"><img src="assets/labs/comms_lab4.jpg" alt="VCO FM generation and calibration evidence" loading="lazy"><span>Open full-resolution lab evidence ↗</span></a></article>
-        <article class="project-card project-featured">
-          <div class="project-topline"><span>05 / FM DEMODULATION</span><span class="project-mark">PLL + ZERO CROSSING</span></div>
-          <h3>FM recovery using PLL and zero-crossing methods</h3>
-          <p>Implemented two FM demodulation methods: a phase-locked-loop demodulator and a zero-crossing pulse-counting demodulator. Evaluated recovered message frequency, pulse-width calibration, and distortion as pulse width and frequency deviation changed.</p>
-          <div class="metric-strip"><div><strong>256.5 Hz</strong><span>PLL input and recovered frequency</span></div><div><strong>246.9 → 246.6 Hz</strong><span>Zero-crossing recovery</span></div><div><strong>0.12%</strong><span>Frequency difference</span></div><div><strong>33.53 mV/kHz</strong><span>Demodulator sensitivity</span></div></div>
-          <p class="fine-print">Pulse-width versus DC-output calibration was nearly linear (R² ≈ 0.9998). Increasing pulse width improved recovered amplitude; excessive pulse width at larger frequency deviation produced overlapping pulses and distortion.</p>
-        
-          <a class="inline-lab-figure" href="assets/labs/comms_lab5.jpg" target="_blank" rel="noopener noreferrer"><img src="assets/labs/comms_lab5.jpg" alt="PLL and zero-crossing FM demodulation evidence" loading="lazy"><span>Open full-resolution lab evidence ↗</span></a></article>
+      <div class="section-title-row">
+        <h2>Build the modulation path.<br>Then prove the signal survived.</h2>
+        <span class="section-note">TIMS · PICOSCOPE · TIME + FREQUENCY DOMAIN</span>
       </div>
+      <p class="section-intro">These five hardware labs cover analog and angle modulation from generation through recovery. Each case study includes the original TIMS setup plus the measured waveform, spectrum, or calibration evidence from the report.</p>
+
+      <article class="case-study">
+        <div class="case-copy">
+          <div class="project-topline"><span>LAB 1 / AM</span><span class="project-mark">ENVELOPE DETECTION</span></div>
+          <h3>Conventional AM, modulation index & diode detection</h3>
+          <p>Generated conventional amplitude modulation using a 100 kHz carrier, varied the DC bias to produce under-modulation, 100% modulation, and over-modulation, then recovered the message with an envelope/diode detector.</p>
+          <ul class="case-points">
+            <li>The 100% modulation case was verified with <b>P = 5.23 V</b> and <b>Q = 0 V</b>.</li>
+            <li>A nominal 60% setup measured approximately <b>61.4% modulation</b>.</li>
+            <li>Time- and frequency-domain measurements were used to connect envelope shape, sidebands, and distortion during over-modulation.</li>
+          </ul>
+          <div class="tag-row"><span>100 kHz carrier</span><span>AM</span><span>Envelope detector</span><span>FFT</span><span>TIMS</span></div>
+        </div>
+        <a class="case-media" href="assets/comms-lab1-am.jpg" target="_blank" rel="noopener noreferrer">
+          <img src="assets/comms-lab1-am.jpg" alt="Communications Lab 1 showing the TIMS AM hardware, measured AM waveform, and frequency spectrum." loading="lazy">
+          <span>Original AM hardware + waveform + spectrum ↗</span>
+        </a>
+      </article>
+
+      <article class="case-study reverse">
+        <div class="case-copy">
+          <div class="project-topline"><span>LAB 2 / DSB-SC</span><span class="project-mark">COHERENT DEMODULATION</span></div>
+          <h3>Suppressed-carrier generation & product demodulation</h3>
+          <p>Generated a double-sideband suppressed-carrier signal by multiplying the message and carrier, verified the suppressed-carrier spectrum, then recovered the message through coherent product demodulation and low-pass filtering.</p>
+          <div class="result-row"><div><strong>98 kHz</strong><span>Lower sideband</span></div><div><strong>100 kHz</strong><span>Carrier reference</span></div><div><strong>102 kHz</strong><span>Upper sideband</span></div></div>
+          <p class="fine-print">The recovered signal retained approximately the original message frequency and shape. A higher message-frequency case was also tested to show the resulting change in sideband spacing.</p>
+        </div>
+        <a class="case-media" href="assets/comms-lab2-dsbsc.jpg" target="_blank" rel="noopener noreferrer">
+          <img src="assets/comms-lab2-dsbsc.jpg" alt="Communications Lab 2 showing DSB-SC hardware, suppressed-carrier spectrum with sidebands, and product-demodulated signals." loading="lazy">
+          <span>Original DSB-SC hardware + spectrum + recovery ↗</span>
+        </a>
+      </article>
+
+      <article class="case-study">
+        <div class="case-copy">
+          <div class="project-topline"><span>LAB 3 / SSB</span><span class="project-mark">PHASING METHOD</span></div>
+          <h3>Single-sideband transmitter & receiver</h3>
+          <p>Built a phasing-method SSB system using quadrature phase splitting, multipliers, gain/phase balancing, signal addition, and receiver-side filtering. The two paths were tuned until the unwanted sideband could be suppressed.</p>
+          <ul class="case-points">
+            <li>Signal-path amplitudes were balanced to within roughly <b>1%</b> before phase adjustment.</li>
+            <li>Both <b>lower-sideband and upper-sideband</b> operation were produced and verified spectrally.</li>
+            <li>The receiver recovered the message through the corresponding phasing and low-pass path.</li>
+          </ul>
+          <div class="tag-row"><span>Quadrature</span><span>Phase balancing</span><span>USB / LSB</span><span>Mixers</span><span>Filtering</span></div>
+        </div>
+        <a class="case-media" href="assets/comms-lab3-ssb.jpg" target="_blank" rel="noopener noreferrer">
+          <img src="assets/comms-lab3-ssb.jpg" alt="Communications Lab 3 showing SSB TIMS hardware, measured sideband spectrum, and recovered phasing signals." loading="lazy">
+          <span>Original SSB hardware + spectral verification ↗</span>
+        </a>
+      </article>
+
+      <article class="case-study reverse">
+        <div class="case-copy">
+          <div class="project-topline"><span>LAB 4 / FM GENERATION</span><span class="project-mark">VCO CALIBRATION</span></div>
+          <h3>Voltage-controlled oscillator characterization & FM generation</h3>
+          <p>Characterized a VCO around a 100 kHz operating point before using the calibration to generate FM with controlled frequency deviation. Measurements were taken across multiple DC input levels and two VCO gain settings.</p>
+          <div class="result-row"><div><strong>−3.7052 kHz/V</strong><span>Lower sensitivity</span></div><div><strong>−13.011 kHz/V</strong><span>Higher sensitivity</span></div><div><strong>0.9995 / 0.9992</strong><span>Linear-fit R²</span></div></div>
+          <p class="fine-print">The calibration established the voltage-to-frequency relationship used to control deviation and interpret changes in FM sideband spacing as message frequency and deviation changed.</p>
+        </div>
+        <a class="case-media" href="assets/comms-lab4-fm-vco.jpg" target="_blank" rel="noopener noreferrer">
+          <img src="assets/comms-lab4-fm-vco.jpg" alt="Communications Lab 4 showing VCO hardware, voltage-to-frequency calibration, and FM time/frequency measurements." loading="lazy">
+          <span>Original VCO hardware + calibration + FM evidence ↗</span>
+        </a>
+      </article>
+
+      <article class="case-study">
+        <div class="case-copy">
+          <div class="project-topline"><span>LAB 5 / FM DEMODULATION</span><span class="project-mark">PLL + ZERO CROSSING</span></div>
+          <h3>Two independent FM recovery methods</h3>
+          <p>Implemented both a phase-locked-loop demodulator and a zero-crossing pulse-counting demodulator, then compared recovered message frequency, output amplitude, pulse-width calibration, and distortion behavior.</p>
+          <div class="result-row"><div><strong>256.5 Hz</strong><span>PLL original = recovered</span></div><div><strong>246.9 → 246.6 Hz</strong><span>Zero-crossing recovery</span></div><div><strong>0.12%</strong><span>Frequency difference</span></div><div><strong>33.53 mV/kHz</strong><span>Measured sensitivity</span></div></div>
+          <p class="fine-print">Pulse width versus DC output was nearly linear with <b>R² ≈ 0.9998</b>. Increasing pulse width improved recovered amplitude until large deviations caused pulse overlap and distortion.</p>
+        </div>
+        <a class="case-media" href="assets/comms-lab5-fm-demod.jpg" target="_blank" rel="noopener noreferrer">
+          <img src="assets/comms-lab5-fm-demod.jpg" alt="Communications Lab 5 showing PLL and zero-crossing demodulator hardware, calibration plot, and recovered waveform." loading="lazy">
+          <span>Original demodulator hardware + calibration + recovery ↗</span>
+        </a>
+      </article>
     </section>
 
     <section class="section" id="digital">
