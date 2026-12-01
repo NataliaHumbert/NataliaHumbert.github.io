@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <meta name="description" content="Natalia Humbert — Electrical Engineering portfolio featuring embedded systems, analog and RF design, FPGA development, communications, and hardware security." />
+  <meta name="description" content="Natalia Humbert — Electrical Engineering portfolio featuring analog electronics, Keysight ADS, RF and communications, FPGA, embedded systems, and hardware security." />
   <meta name="theme-color" content="#0b1420" />
   <title>Natalia Humbert | Electrical Engineering Portfolio</title>
   <link rel="icon" href="favicon.svg" type="image/svg+xml" />
@@ -14,13 +14,15 @@
 </head>
 <body>
   <header class="site-header">
-    <a class="brand" href="#top" aria-label="Natalia Humbert home">NH<span>.</span></a>
+    <a class="brand" href="#top">NH<span>.</span></a>
     <nav aria-label="Main navigation">
       <a href="#about">About</a>
       <a href="#experience">Experience</a>
-      <a href="#projects">Projects</a>
-      <a href="#videos">Demos</a>
-      <a href="#skills">Skills</a>
+      <a href="#analog">Analog + ADS</a>
+      <a href="#communications">Comms</a>
+      <a href="#digital">FPGA</a>
+      <a href="#demos">Demos</a>
+      <a href="#education">Education</a>
     </nav>
     <a class="header-link" href="mailto:nataliahumbert39@gmail.com">Contact <span>↗</span></a>
   </header>
@@ -28,59 +30,43 @@
   <main id="top">
     <section class="hero">
       <div class="hero-copy">
-        <p class="eyebrow"><span class="eyebrow-line"></span> ELECTRICAL ENGINEERING · EMBEDDED SYSTEMS · DIGITAL DESIGN</p>
-        <h1>Building systems<br>that work <em>in the real world.</em></h1>
+        <p class="eyebrow"><span class="eyebrow-line"></span> ELECTRICAL ENGINEERING · EMBEDDED SYSTEMS · INTELLIGENT HARDWARE</p>
+        <h1>Engineering from<br>first principles to<br><em>measured results.</em></h1>
         <p class="hero-text">
           I'm Natalia Humbert, an Electrical Engineering student at Florida Atlantic University.
-          I design, simulate, build, and test hardware and digital systems—from analog circuits
-          and communications to FPGA and embedded control.
+          My work spans analog circuit design, Keysight ADS simulation, RF and communications,
+          FPGA development, embedded hardware, and hardware security—with an emphasis on
+          designing, building, testing, and explaining what the measurements actually show.
         </p>
         <div class="hero-actions">
-          <a class="button primary" href="#projects">Explore projects <span>↓</span></a>
-          <a class="button secondary" href="#experience">Engineering experience</a>
+          <a class="button primary" href="#projects">Explore engineering work <span>↓</span></a>
+          <a class="button secondary" href="#demos">Watch hardware demos</a>
         </div>
         <div class="quick-facts">
-          <div><strong>May 2027</strong><span>B.S. Electrical Engineering</span></div>
           <div><strong>3.762 / 4.00</strong><span>GPA</span></div>
-          <div><strong>FAU</strong><span>Boca Raton, Florida</span></div>
+          <div><strong>May 2027</strong><span>B.S. Electrical Engineering</span></div>
+          <div><strong>4+1</strong><span>M.S. Artificial Intelligence pathway</span></div>
         </div>
       </div>
-      <div class="hero-index" aria-hidden="true">
-        <span>PORTFOLIO</span>
-        <strong>01—06</strong>
-        <span>SELECTED WORK</span>
-      </div>
+      <div class="hero-index" aria-hidden="true"><span>TECHNICAL PORTFOLIO</span><strong>01—08</strong><span>DESIGN · SIMULATE · BUILD · TEST</span></div>
     </section>
 
-    <section id="about" class="section about-section">
-      <div class="section-kicker">01 <span>/</span> ABOUT</div>
-      <div class="about-grid">
-        <h2>From schematic<br>to working system.</h2>
-        <div class="about-copy">
-          <p class="lead">
-            I enjoy engineering work that moves beyond the schematic—where analysis,
-            implementation, measurement, and troubleshooting all matter.
-          </p>
-          <p>
-            My coursework and projects span analog electronics, RF and communications,
-            FPGA-based digital systems, embedded hardware, control, and hardware security.
-            I approach each build by predicting its behavior, validating it in simulation,
-            testing the physical system, and understanding the difference between the model
-            and the measurement.
-          </p>
-          <div class="process-line">
-            <span>DESIGN</span><i></i><span>SIMULATE</span><i></i><span>BUILD</span><i></i><span>VALIDATE</span>
-          </div>
+    <section class="section intro-section" id="about">
+      <div class="section-kicker">01 <span>/</span> ENGINEERING PROFILE</div>
+      <div class="intro-grid">
+        <h2>Not just the schematic.<br>The circuit on the bench.</h2>
+        <div class="intro-copy">
+          <p class="lead">I like the part of engineering where the theoretical design meets the physical system—and the results have to be explained.</p>
+          <p>Across coursework and independent project work, I have designed circuits analytically, modeled them in PSpice and Keysight ADS, implemented hardware on breadboards and FPGA boards, and compared simulated behavior with measured waveforms, frequency response, timing, and device operation.</p>
+          <p>My strongest technical interests are analog and mixed-signal electronics, embedded and digital systems, communications, and intelligent hardware for demanding applications.</p>
+          <div class="process-line"><span>ANALYZE</span><i></i><span>SIMULATE</span><i></i><span>IMPLEMENT</span><i></i><span>MEASURE</span><i></i><span>DEBUG</span></div>
         </div>
       </div>
     </section>
 
-    <section id="experience" class="section">
-      <div class="section-kicker">02 <span>/</span> EXPERIENCE</div>
-      <div class="section-title-row">
-        <h2>Engineering experience</h2>
-        <span class="section-note">DEC 2025 — PRESENT</span>
-      </div>
+    <section class="section" id="experience">
+      <div class="section-kicker">02 <span>/</span> ENGINEERING EXPERIENCE</div>
+      <div class="section-title-row"><h2>Engineering in the field</h2><span class="section-note">DEC 2025 — PRESENT</span></div>
       <article class="experience-card">
         <div class="experience-side">
           <span class="status-dot"></span>
@@ -89,188 +75,242 @@
           <p class="muted">Mobile telemedicine systems</p>
         </div>
         <div class="experience-detail">
-          <p class="experience-lead">
-            Integrate and test mobile telemedicine systems used in ambulances and mobile stroke units,
-            supporting real-time transmission of video, sensor, and diagnostic data to remote physicians.
-          </p>
+          <p class="experience-lead">Integrate and test mobile telemedicine systems used in ambulances and mobile stroke units, supporting real-time transmission of video, sensor, and diagnostic data to remote physicians.</p>
           <ul>
-            <li>Troubleshoot hardware, software, and wireless connectivity across cameras, sensors, networking equipment, and medical-grade mobile carts.</li>
+            <li>Troubleshoot hardware, software, and wireless connectivity across cameras, sensors, networking equipment, and medical-grade mobile carts in low-bandwidth environments.</li>
             <li>Perform functional and performance testing of live video streaming, device communication, and data capture.</li>
-            <li>Document failures, assist with root-cause analysis, and evaluate system reliability in low-bandwidth environments.</li>
+            <li>Document failures, assist with root-cause analysis, and evaluate system reliability.</li>
             <li>Support secure end-to-end testing between pre-hospital units and remote medical teams.</li>
           </ul>
         </div>
       </article>
     </section>
 
-    <section id="projects" class="section projects-section">
-      <div class="section-kicker">03 <span>/</span> SELECTED PROJECTS</div>
-      <div class="section-title-row">
-        <h2>Selected engineering work</h2>
-        <p class="section-note">DESIGN · IMPLEMENTATION · MEASURED RESULTS</p>
+    <section class="section highlights-section" id="projects">
+      <div class="section-kicker">03 <span>/</span> SELECTED TECHNICAL RESULTS</div>
+      <h2>Numbers that tell the story.</h2>
+      <div class="highlight-grid">
+        <article><strong>0% → 69%</strong><span>Simulated yield improvement after adding a common-collector buffer to a CE amplifier</span></article>
+        <article><strong>+156.2%</strong><span>Overall bandwidth improvement after converting a differential stage to cascode</span></article>
+        <article><strong>63.451°</strong><span>Compensated phase margin in a five-stage feedback amplifier</span></article>
+        <article><strong>235 MHz</strong><span>Reported maximum frequency of the FPGA vending-machine controller</span></article>
+        <article><strong>707.85 kHz</strong><span>Measured bandwidth of a physically built wideband BJT amplifier</span></article>
+        <article><strong>R² ≈ 0.9998</strong><span>Pulse-width/DC-output calibration for FM demodulation</span></article>
+      </div>
+      <p class="method-note">Results are labeled by method—analytical, simulated, or measured—throughout the project descriptions below.</p>
+    </section>
+
+    <section class="section" id="analog">
+      <div class="section-kicker">04 <span>/</span> ANALOG ELECTRONICS & CIRCUIT DESIGN</div>
+      <div class="section-title-row"><h2>Analog design, simulation & hardware</h2><span class="section-note">PSpice · KEYSIGHT ADS · BENCH VALIDATION</span></div>
+
+      <div class="subsection-heading"><span class="subsection-number">A</span><div><p class="small-label">ELECTRONICS I</p><h3>Op-amps, diodes, BJT stages & power conditioning</h3></div></div>
+      <div class="project-grid">
+        <article class="project-card">
+          <div class="project-topline"><span>OP-AMP DESIGN</span><span class="project-mark">µA741</span></div>
+          <h3>Amplifiers, comparators & square-wave generation</h3>
+          <p>Built comparator, inverting-amplifier, two-stage non-inverting-amplifier, and square-wave-generator circuits. Designed two cascaded amplifier stages around gains of 7 and 9 for a target overall gain of 63 V/V.</p>
+          <div class="metric-strip"><div><strong>1.60 Vpp</strong><span>Hardware output</span></div><div><strong>26.8 mVpp</strong><span>Input signal</span></div><div><strong>143.2 Hz</strong><span>Measured oscillator</span></div></div>
+          <p class="fine-print">The square-wave generator was designed for 140 Hz; measured frequency differed by 2.29%. Comparator tests verified switching behavior at multiple reference thresholds.</p>
+        </article>
+        <article class="project-card">
+          <div class="project-topline"><span>DIODE CIRCUITS</span><span class="project-mark">POWER</span></div>
+          <h3>Voltage doublers, limiters & rectifiers</h3>
+          <p>Characterized silicon and germanium diode forward drops, then applied the devices in voltage-doubling, limiting, LED, half-wave, and full-wave rectifier circuits.</p>
+          <div class="metric-strip"><div><strong>19.03 V</strong><span>Doubler, open circuit</span></div><div><strong>7.67 V</strong><span>With 330 Ω load</span></div><div><strong>1.14 Vpp</strong><span>Limiter output</span></div></div>
+          <p class="fine-print">The limiter reduced an approximately 10.4 Vpp input and clipped near +0.580 V and −0.560 V. A 100 µF full-wave filter produced a smoother DC output around 4.21 V.</p>
+        </article>
+        <article class="project-card">
+          <div class="project-topline"><span>BJT & CMOS</span><span class="project-mark">DISCRETE</span></div>
+          <h3>BJT amplifier & CMOS ring oscillator</h3>
+          <p>Simulated and built a two-stage BJT amplifier combining a common-emitter gain stage with a common-collector buffer. DC operating points closely tracked PSpice predictions.</p>
+          <div class="metric-strip"><div><strong>38.12 dB</strong><span>Gain at 5 kHz</span></div><div><strong>29.43 dB</strong><span>Gain at 5.3 MHz</span></div><div><strong>1.57 MHz</strong><span>CMOS ring oscillator</span></div></div>
+          <p class="fine-print">Also built a three-stage CMOS ring oscillator using a CD4007 array. The BJT measurements showed the expected high-frequency gain reduction.</p>
+        </article>
       </div>
 
+      <div class="subsection-heading subsection-gap"><span class="subsection-number">B</span><div><p class="small-label">PSPICE DESIGN STUDIES</p><h3>Seven analytical and simulation projects</h3></div></div>
       <div class="project-grid">
+        <article class="project-card compact-card"><div class="project-topline"><span>01 / AMPLIFICATION</span><span class="project-mark">PSpice</span></div><h3>Two-stage inverting op-amp</h3><p>Designed cascaded µA741 stages with gains of −7 and −9 for a target net gain of +63 V/V. Simulated gain: <b>62.965 V/V</b>.</p></article>
+        <article class="project-card compact-card"><div class="project-topline"><span>02 / LEVEL SHIFTING</span><span class="project-mark">PSpice</span></div><h3>Inverting level-shifting amplifier</h3><p>Mapped an input range of −3.5 V to +3.5 V to a target output range of −4 V to +7 V. Simulated output peaks: <b>−3.9984 V and +6.9973 V</b>.</p></article>
+        <article class="project-card compact-card"><div class="project-topline"><span>03 / FILTER DESIGN</span><span class="project-mark">PSpice</span></div><h3>Active low-pass filter for noise separation</h3><p>Designed to preserve a 140 Hz signal while suppressing a 45 kHz noise component. Designed cutoff: approximately 280 Hz; simulated −3 dB cutoff: <b>281.634 Hz</b>; gain at 45.749 kHz: <b>−43.936 dB</b>.</p></article>
+        <article class="project-card compact-card"><div class="project-topline"><span>04 / SIGNAL CONDITIONING</span><span class="project-mark">PSpice</span></div><h3>Three-stage analog signal chain</h3><p>Analyzed a non-inverting amplifier, voltage-follower buffer, and inverting low-pass stage. The buffer preserved the first-stage signal at approximately 0.8 V; the final stage produced a similar magnitude with inverted polarity.</p></article>
+        <article class="project-card compact-card"><div class="project-topline"><span>05 / DC NETWORKS</span><span class="project-mark">PSpice</span></div><h3>Diode & Zener network analysis</h3><p>Compared hand-calculated node voltages and branch currents with PSpice device models. Example: V1 = 15.35 V analytical vs. 15.37 V simulated; Zener current = 16.67 mA vs. 16.56 mA.</p></article>
+        <article class="project-card compact-card"><div class="project-topline"><span>06–07 / POWER</span><span class="project-mark">PSpice</span></div><h3>Rectifier filters & voltage regulation</h3><p>Designed half-wave and full-wave filters for less than 0.8 Vpp ripple: simulated ripple was 0.717 Vpp and 0.624 Vpp. A center-tapped full-wave design produced 0.244 Vpp against a 0.218 Vpp analytical prediction.</p></article>
+      </div>
+
+      <div class="subsection-heading subsection-gap"><span class="subsection-number">C</span><div><p class="small-label">ELECTRONICS II · ADVANCED DESIGN SYSTEM</p><h3>Four ADS design studies</h3></div></div>
+      <div class="project-grid ads-grid">
         <article class="project-card project-featured">
-          <div class="project-topline"><span>01 / EMBEDDED SYSTEMS</span><span class="project-mark">ESP32</span></div>
-          <div class="project-content">
-            <h3>Embedded Design Project</h3>
-            <p>
-              Developed an ESP32-based sensor and actuator prototype integrating servo motion,
-              photoresistor-driven PWM behavior, touch-input toggling, and temperature-threshold logic.
-              The physical demonstration shows the assembled breadboard system operating with
-              sensor hardware, servo actuation, and LED status indicators.
-            </p>
-            <div class="tag-row"><span>ESP32</span><span>PWM</span><span>Sensor I/O</span><span>Servo Control</span></div>
-            <a class="text-link" href="https://drive.google.com/file/d/1XJx2rCvh6a-5slsBuqLGANkHmuWsA9av/view?usp=drivesdk" target="_blank" rel="noopener noreferrer">Watch 48-second hardware demo <b>↗</b></a>
-          </div>
-          <div class="project-side-note"><strong>HARDWARE</strong><span>Sensor inputs<br>Actuator output<br>LED indicators</span></div>
+          <div class="project-topline"><span>ADS HW1 / ROBUST DESIGN & YIELD ANALYSIS</span><span class="project-mark">CE + CC</span></div>
+          <h3>Common-emitter amplifier with common-collector buffering</h3>
+          <p>Designed a common-emitter amplifier for approximately −69 V/V gain, minimum 13 kΩ input resistance, and operation over the specified frequency range. The nominal CE design met its electrical requirements, but tolerance analysis exposed its sensitivity to load variation.</p>
+          <div class="metric-strip"><div><strong>0%</strong><span>CE-only yield / 100 trials</span></div><div><strong>69%</strong><span>CE + CC yield / 100 trials</span></div><div><strong>71.357 V/V</strong><span>Buffered gain at 5 kHz</span></div></div>
+          <p class="fine-print">Added a common-collector buffer with approximately 0.997 V/V gain and calculated input resistance near 43.76 kΩ. The buffer isolated the CE stage from large external load-resistance variation and improved simulated yield without materially changing gain.</p>
         </article>
-
         <article class="project-card">
-          <div class="project-topline"><span>02 / FPGA & DIGITAL DESIGN</span><span class="project-mark">VHDL</span></div>
-          <h3>FPGA Vending-Machine Controller</h3>
-          <p>
-            Designed a transaction controller with soda selection, coin inputs, payment tracking,
-            exact-payment acceptance, change calculation, invalid-selection handling, insufficient-payment
-            rejection, and lockout behavior.
-          </p>
-          <div class="metric-strip">
-            <div><strong>152</strong><span>LUTs</span></div>
-            <div><strong>314</strong><span>Flip-flops</span></div>
-            <div><strong>235 MHz</strong><span>Max frequency</span></div>
-          </div>
-          <div class="tag-row"><span>FPGA</span><span>State Machines</span><span>Timing Analysis</span></div>
-          <a class="text-link" href="https://drive.google.com/file/d/1CVlv1lIdKBy2j3zjKqV8IR9sLGwnEEWT/view?usp=drivesdk" target="_blank" rel="noopener noreferrer">Watch 36-second board demo <b>↗</b></a>
+          <div class="project-topline"><span>ADS HW2 / DIFFERENTIAL AMPLIFIER</span><span class="project-mark">BJT</span></div>
+          <h3>Current mirrors, active loads & Widlar source</h3>
+          <p>Analyzed and simulated a BJT differential amplifier using 2N3904 NPN and 2N3906 PNP transistors. Compared analytical bias calculations with ADS harmonic-balance results and evaluated differential gain, common-mode gain, and input resistance.</p>
+          <div class="metric-strip"><div><strong>752 V/V</strong><span>Simulated differential gain</span></div><div><strong>2.02 MΩ</strong><span>Input resistance</span></div><div><strong>0.00175 V/V</strong><span>Common-mode gain</span></div></div>
+          <p class="fine-print">A 4 V common-mode input produced approximately 7 mV at the output. The simulated input resistance was 2.02 MΩ versus 2.17 MΩ analytically; the differential gain exceeded the 600 V/V design minimum.</p>
         </article>
-
         <article class="project-card">
-          <div class="project-topline"><span>03 / ANALOG & RF DESIGN</span><span class="project-mark">ADS</span></div>
-          <h3>Wideband BJT Amplifier</h3>
-          <p>
-            Simulated and physically built a high-gain, two-stage DC-coupled BJT amplifier.
-            Compared ADS predictions with hardware measurements and debugged a noise-sensitive
-            network-analyzer setup.
-          </p>
-          <div class="metric-strip">
-            <div><strong>1,107 V/V</strong><span>Measured gain</span></div>
-            <div><strong>707.85 kHz</strong><span>Bandwidth</span></div>
-          </div>
-          <div class="tag-row"><span>BJT</span><span>Keysight ADS</span><span>Frequency Response</span></div>
+          <div class="project-topline"><span>ADS HW3 / MULTISTAGE AMPLIFIER</span><span class="project-mark">CASCODE</span></div>
+          <h3>Cascode optimization of a four-stage op-amp</h3>
+          <p>Evaluated a four-stage operational amplifier, identified bandwidth limitations, and converted the second differential stage to a cascode configuration. Adjusted bias conditions and R5 to keep transistors in the intended operating region and meet the DC output-offset requirement.</p>
+          <div class="metric-strip"><div><strong>10.13 → 21.45 MHz</strong><span>Isolated stage-2 bandwidth</span></div><div><strong>136.2 → 349.0 kHz</strong><span>Overall bandwidth</span></div><div><strong>2.03 mV</strong><span>Final output offset</span></div></div>
+          <p class="fine-print">Overall bandwidth improved by 156.2% while gain changed from 80.103 dB to 79.528 dB. The isolated cascode stage gained 111.75% bandwidth; reintegration showed the importance of interstage loading.</p>
         </article>
-
-        <article class="project-card">
-          <div class="project-topline"><span>04 / FILTERS & OSCILLATORS</span><span class="project-mark">ANALOG</span></div>
-          <h3>Active Filter & Colpitts Oscillator</h3>
-          <p>
-            Built a fourth-order Sallen-Key active band-pass filter and a Colpitts oscillator
-            followed by a Class C stage. Validated center frequency, gain, resonance, and
-            harmonic content using hardware measurements.
-          </p>
-          <div class="metric-strip">
-            <div><strong>15 kHz</strong><span>Filter center</span></div>
-            <div><strong>2.2424 MHz</strong><span>Oscillator fundamental</span></div>
-          </div>
-          <div class="tag-row"><span>µA741</span><span>Colpitts</span><span>Spectrum Analysis</span></div>
+        <article class="project-card project-featured">
+          <div class="project-topline"><span>ADS HW4 / FEEDBACK AMPLIFIERS</span><span class="project-mark">STABILITY</span></div>
+          <h3>Five-stage amplifier with dominant-pole compensation</h3>
+          <p>Analyzed a high-gain five-stage amplifier and demonstrated why open-loop gain alone does not guarantee stable closed-loop operation. The uncompensated amplifier had a negative phase margin and sustained oscillation after feedback was applied. Designed and simulated a dominant-pole compensation network to stabilize the closed-loop system.</p>
+          <div class="metric-strip"><div><strong>533,089 V/V</strong><span>Open-loop gain</span></div><div><strong>−177.144°</strong><span>Uncompensated phase margin</span></div><div><strong>17.13 µF</strong><span>Compensation capacitor</span></div><div><strong>63.451°</strong><span>Compensated phase margin</span></div></div>
+          <p class="fine-print">The uncompensated transient response oscillated at 7.304 Vpp. Compensation shifted crossover from 26.44 MHz to 76.64 kHz; the compensated amplifier achieved 20 V/V closed-loop gain, 114.8 kHz bandwidth, and a damped transient response that settled near 108.3 mV after 15–20 µs without sustained oscillation.</p>
         </article>
+      </div>
 
+      <div class="subsection-heading subsection-gap"><span class="subsection-number">D</span><div><p class="small-label">ELECTRONICS II · PHYSICAL LABORATORY BUILDS</p><h3>Simulation compared against measured hardware</h3></div></div>
+      <div class="project-grid">
         <article class="project-card">
-          <div class="project-topline"><span>05 / COMMUNICATIONS</span><span class="project-mark">RF</span></div>
-          <h3>Modulation & Demodulation Systems</h3>
-          <p>
-            Implemented and evaluated AM, DSB-SC, SSB phasing, VCO-based FM generation,
-            PLL demodulation, and zero-crossing demodulation using telecommunications
-            hardware and time- and frequency-domain measurements.
-          </p>
-          <div class="metric-strip">
-            <div><strong>98 / 102 kHz</strong><span>DSB-SC sidebands</span></div>
-            <div><strong>0.9998</strong><span>Demodulation fit R²</span></div>
-          </div>
-          <div class="tag-row"><span>AM / FM</span><span>SSB</span><span>PLL</span><span>Signal Analysis</span></div>
+          <div class="project-topline"><span>WIDEBAND AMPLIFIER</span><span class="project-mark">2N3904</span></div>
+          <h3>DC-coupled two-stage BJT amplifier</h3>
+          <p>Simulated and physically built a two-stage DC-coupled amplifier, then verified DC bias, transient gain, and frequency response. Debugged a noise-sensitive network-analyzer setup by changing the excitation point and adding a 330 Ω series resistor.</p>
+          <div class="metric-strip"><div><strong>1,107 V/V</strong><span>Measured gain</span></div><div><strong>1,240 V/V</strong><span>ADS gain</span></div><div><strong>707.85 kHz</strong><span>Measured bandwidth</span></div></div>
         </article>
-
         <article class="project-card">
-          <div class="project-topline"><span>06 / DIGITAL SYSTEMS</span><span class="project-mark">FPGA</span></div>
-          <h3>Register File, ALU & Multiplier</h3>
-          <p>
-            Implemented an 8 × 4-bit register file, a 6-bit ALU with 16 selectable operations,
-            and an 8-bit binary multiplier. Verified behavior through simulation and physical
-            FPGA demonstrations.
-          </p>
-          <div class="metric-strip">
-            <div><strong>16</strong><span>ALU operations</span></div>
-            <div><strong>65,025</strong><span>Max product tested</span></div>
-            <div><strong>8.499 ns</strong><span>Multiplier delay</span></div>
-          </div>
-          <div class="tag-row"><span>VHDL</span><span>Vivado</span><span>RTL Verification</span></div>
+          <div class="project-topline"><span>ACTIVE FILTER</span><span class="project-mark">SALLEN–KEY</span></div>
+          <h3>Fourth-order active band-pass filter</h3>
+          <p>Built a cascaded two-stage Sallen-Key active band-pass filter using µA741 op-amps. Compared ADS response with the physical network-analyzer measurements.</p>
+          <div class="metric-strip"><div><strong>15.05 kHz</strong><span>ADS center frequency</span></div><div><strong>15.00 kHz</strong><span>Measured center</span></div><div><strong>21.28 dB</strong><span>Measured peak gain</span></div></div>
+          <p class="fine-print">Measured cutoff frequencies were approximately 9.245 kHz and 25.18 kHz, producing a 15.94 kHz measured bandwidth.</p>
         </article>
-
         <article class="project-card">
-          <div class="project-topline"><span>07 / HARDWARE SECURITY</span><span class="project-mark">SECURITY</span></div>
-          <h3>Side-Channel IDS for Mission-Critical UAVs</h3>
-          <p>
-            Co-developed a proposed intrusion-detection architecture that considers power,
-            electromagnetic, and timing leakage as hardware-level attack surfaces. The design
-            combines sensing, feature extraction, threshold-based anomaly detection, and
-            machine-learning classification within UAV constraints.
-          </p>
-          <div class="tag-row"><span>Threat Modeling</span><span>Side Channels</span><span>ML Detection</span><span>AES</span></div>
-        </article>
-
-        <article class="project-card">
-          <div class="project-topline"><span>08 / MICROCONTROLLER CONTROL</span><span class="project-mark">HARDWARE</span></div>
-          <h3>Sensor Interfaces & Actuation</h3>
-          <p>
-            Built and tested microcontroller systems using LED outputs, servo and stepper motors,
-            a 4 × 4 keypad, PIR motion sensing, and serial-monitor feedback. Work included
-            breadboarding, driver integration, digital I/O, and hardware troubleshooting.
-          </p>
-          <div class="tag-row"><span>Microcontrollers</span><span>Keypad</span><span>PIR</span><span>Motor Drivers</span></div>
-          <a class="text-link" href="#videos">View hardware demonstrations <b>↓</b></a>
+          <div class="project-topline"><span>OSCILLATOR & RF AMPLIFIER</span><span class="project-mark">COLPITTS</span></div>
+          <h3>Colpitts oscillator & Class C amplifier</h3>
+          <p>Simulated and built a transistor-based Colpitts oscillator followed by a nonlinear Class C stage. Used time-domain and spectrum measurements to compare theoretical, simulated, and measured oscillation frequency and harmonic content.</p>
+          <div class="metric-strip"><div><strong>2.251 MHz</strong><span>Theoretical</span></div><div><strong>2.233 MHz</strong><span>ADS</span></div><div><strong>2.2424 MHz</strong><span>Measured fundamental</span></div></div>
+          <p class="fine-print">Measured fundamental was approximately 0.38% from theory; harmonics appeared near 4.4836, 6.7261, and 8.9685 MHz.</p>
         </article>
       </div>
     </section>
 
-    <section id="videos" class="section video-section">
-      <div class="section-kicker">04 <span>/</span> VIDEO DEMONSTRATIONS</div>
-      <div class="section-title-row">
-        <h2>See the hardware<br>in operation.</h2>
-        <p class="section-note">SELECTED BUILD & TEST FOOTAGE</p>
-      </div>
-      <div class="video-grid">
-        <article class="video-card video-player video-featured">
-          <div class="video-embed">
-            <iframe src="https://drive.google.com/file/d/1XJx2rCvh6a-5slsBuqLGANkHmuWsA9av/preview"
-              title="ESP32 Embedded Design Project demonstration"
-              loading="lazy" allow="autoplay; encrypted-media" allowfullscreen></iframe>
-          </div>
-          <div class="video-caption">
-            <span class="video-meta">00:48 · EMBEDDED SYSTEMS</span>
-            <strong>ESP32 Embedded Design Project</strong>
-            <span class="video-description">Sensor inputs, servo actuation, and LED status response.</span>
-            <a class="video-cta" href="https://drive.google.com/file/d/1XJx2rCvh6a-5slsBuqLGANkHmuWsA9av/view?usp=drivesdk" target="_blank" rel="noopener noreferrer">Open in Drive <b>↗</b></a>
-          </div>
+    <section class="section" id="communications">
+      <div class="section-kicker">05 <span>/</span> COMMUNICATIONS & SIGNAL PROCESSING</div>
+      <div class="section-title-row"><h2>Modulation, transmission & recovery</h2><span class="section-note">TIMS · PICOSCOPE · SPECTRUM ANALYSIS</span></div>
+      <p class="section-intro">Five communications-system hardware projects using TIMS telecommunications modules, PicoScope, time-domain waveforms, and frequency-domain measurements. The work focused on building the modulation/demodulation paths and verifying what the signals did—not just describing the theory.</p>
+      <div class="project-grid">
+        <article class="project-card">
+          <div class="project-topline"><span>01 / AM</span><span class="project-mark">ENVELOPE DETECTION</span></div>
+          <h3>Conventional AM & envelope detection</h3>
+          <p>Generated a 100 kHz carrier and adjusted the DC level to examine under-modulation, 100% modulation, and over-modulation. Used spectral analysis and diode/envelope detection to recover the message and observe distortion under over-modulation.</p>
+          <div class="metric-strip"><div><strong>P = 5.23 V</strong><span>100% case</span></div><div><strong>Q = 0 V</strong><span>100% case</span></div><div><strong>61.4%</strong><span>Measured nominal 60% case</span></div></div>
         </article>
-        <article class="video-card video-player">
-          <div class="video-embed">
-            <iframe src="https://drive.google.com/file/d/1CVlv1lIdKBy2j3zjKqV8IR9sLGwnEEWT/preview"
-              title="FPGA vending-machine controller demonstration"
-              loading="lazy" allow="autoplay; encrypted-media" allowfullscreen></iframe>
-          </div>
-          <div class="video-caption">
-            <span class="video-meta">00:36 · FPGA</span>
-            <strong>Vending-Machine Controller</strong>
-            <span class="video-description">Selection, payment, change, invalid inputs, and lockout.</span>
-            <a class="video-cta" href="https://drive.google.com/file/d/1CVlv1lIdKBy2j3zjKqV8IR9sLGwnEEWT/view?usp=drivesdk" target="_blank" rel="noopener noreferrer">Open in Drive <b>↗</b></a>
-          </div>
+        <article class="project-card">
+          <div class="project-topline"><span>02 / DSB-SC</span><span class="project-mark">PRODUCT DEMODULATION</span></div>
+          <h3>Suppressed-carrier modulation & coherent recovery</h3>
+          <p>Generated double-sideband suppressed-carrier modulation using multiplication, then recovered the message through coherent product demodulation. Verified suppressed-carrier behavior and compared the recovered signal with the original message.</p>
+          <div class="metric-strip"><div><strong>98 kHz</strong><span>Lower sideband</span></div><div><strong>100 kHz</strong><span>Carrier reference</span></div><div><strong>102 kHz</strong><span>Upper sideband</span></div></div>
+        </article>
+        <article class="project-card">
+          <div class="project-topline"><span>03 / SSB</span><span class="project-mark">PHASING METHOD</span></div>
+          <h3>Single-sideband transmitter & receiver</h3>
+          <p>Built a phasing-method SSB system using quadrature phase splitting, multipliers, phase adjustment, gain balancing, summation, and filtering. Produced and recovered both lower- and upper-sideband signals.</p>
+          <div class="metric-strip"><div><strong>≈1%</strong><span>Path amplitude balance</span></div><div><strong>USB + LSB</strong><span>Both sidebands verified</span></div></div>
+        </article>
+        <article class="project-card">
+          <div class="project-topline"><span>04 / FM GENERATION</span><span class="project-mark">VCO CALIBRATION</span></div>
+          <h3>VCO-based FM generation & calibration</h3>
+          <p>Generated FM around a 100 kHz center frequency and characterized the VCO over multiple DC input levels. Used linear calibration fits to quantify voltage-to-frequency sensitivity and understand frequency deviation.</p>
+          <div class="metric-strip"><div><strong>−3.7052 kHz/V</strong><span>Lower gain setting</span></div><div><strong>−13.011 kHz/V</strong><span>Higher gain setting</span></div><div><strong>0.9995 / 0.9992</strong><span>Calibration R²</span></div></div>
+        </article>
+        <article class="project-card project-featured">
+          <div class="project-topline"><span>05 / FM DEMODULATION</span><span class="project-mark">PLL + ZERO CROSSING</span></div>
+          <h3>FM recovery using PLL and zero-crossing methods</h3>
+          <p>Implemented two FM demodulation methods: a phase-locked-loop demodulator and a zero-crossing pulse-counting demodulator. Evaluated recovered message frequency, pulse-width calibration, and distortion as pulse width and frequency deviation changed.</p>
+          <div class="metric-strip"><div><strong>256.5 Hz</strong><span>PLL input and recovered frequency</span></div><div><strong>246.9 → 246.6 Hz</strong><span>Zero-crossing recovery</span></div><div><strong>0.12%</strong><span>Frequency difference</span></div><div><strong>33.53 mV/kHz</strong><span>Demodulator sensitivity</span></div></div>
+          <p class="fine-print">Pulse-width versus DC-output calibration was nearly linear (R² ≈ 0.9998). Increasing pulse width improved recovered amplitude; excessive pulse width at larger frequency deviation produced overlapping pulses and distortion.</p>
         </article>
       </div>
+    </section>
 
-      <div class="video-library">
-        <div>
-          <p class="small-label">MICROCONTROLLER & CONTROL LABS</p>
-          <p class="muted">Individual clips showing the physical hardware tests.</p>
-        </div>
+    <section class="section" id="digital">
+      <div class="section-kicker">06 <span>/</span> FPGA & DIGITAL SYSTEMS</div>
+      <div class="section-title-row"><h2>RTL, logic design & board verification</h2><span class="section-note">VHDL · VIVADO · NEXYS A7</span></div>
+      <p class="section-intro">Implemented, simulated, and physically demonstrated sequential and combinational digital designs. The work includes testbench development, RTL review, resource utilization, timing analysis, and switch/LED or display-level verification on FPGA hardware.</p>
+      <div class="project-grid">
+        <article class="project-card">
+          <div class="project-topline"><span>01 / SEQUENTIAL LOGIC</span><span class="project-mark">PIPELINE</span></div>
+          <h3>Two-bit synchronous pipeline register</h3>
+          <p>Implemented two cascaded 2-bit register stages. On each rising clock edge, the first stage captures the input while the output stage captures the previous value, creating a one-clock-edge pipeline delay.</p>
+          <div class="metric-strip"><div><strong>4</strong><span>Flip-flops</span></div><div><strong>0</strong><span>LUTs</span></div><div><strong>4</strong><span>Input patterns verified</span></div></div>
+        </article>
+        <article class="project-card">
+          <div class="project-topline"><span>02 / COMBINATIONAL LOGIC</span><span class="project-mark">COMPARATOR</span></div>
+          <h3>Two-bit equality comparator: four implementations</h3>
+          <p>Implemented equivalent if-then-else, when-else, Boolean-equation, and LUT-primitive versions. Compared two 2-bit buses and verified that all four outputs asserted when inputs matched.</p>
+          <div class="metric-strip"><div><strong>3 LUTs</strong><span>Resource use</span></div><div><strong>8.993 ns</strong><span>Critical-path delay</span></div><div><strong>111.2 MHz</strong><span>Reported max frequency</span></div></div>
+        </article>
+        <article class="project-card">
+          <div class="project-topline"><span>03 / STORAGE</span><span class="project-mark">REGISTER FILE</span></div>
+          <h3>Eight-register, four-bit register file</h3>
+          <p>Designed an 8 × 4-bit addressable register file with a 3-bit address, 4-bit data input/output, clocked write behavior, and reset. Programmed the Nexys A7 board and demonstrated writes and reads across all eight addresses.</p>
+          <div class="metric-strip"><div><strong>8 × 4</strong><span>Storage array</span></div><div><strong>17 LUTs</strong><span>Resource use</span></div><div><strong>32 FFs</strong><span>Storage elements</span></div></div>
+        </article>
+        <article class="project-card">
+          <div class="project-topline"><span>04 / ARITHMETIC & LOGIC</span><span class="project-mark">ALU</span></div>
+          <h3>Six-bit multi-function ALU</h3>
+          <p>Designed an ALU with two 6-bit operands, a 4-bit operation selector, and a 6-bit result. Implemented 16 selectable operations spanning arithmetic, multiplication, logic, and shifting; verified 48 operation/output cases across three operand pairs.</p>
+          <div class="metric-strip"><div><strong>16</strong><span>Operation codes</span></div><div><strong>82 LUTs</strong><span>Resource use</span></div><div><strong>0 FFs</strong><span>Combinational design</span></div></div>
+        </article>
+        <article class="project-card">
+          <div class="project-topline"><span>05 / ARITHMETIC</span><span class="project-mark">MULTIPLIER</span></div>
+          <h3>Eight-bit binary multiplier</h3>
+          <p>Implemented and demonstrated an 8-bit × 8-bit multiplier. Physical test cases included 6 × 27 = 162, 224 × 24 = 5,376, and 255 × 255 = 65,025.</p>
+          <div class="metric-strip"><div><strong>87 LUTs</strong><span>Resource use</span></div><div><strong>32 FFs</strong><span>Sequential elements</span></div><div><strong>8.499 ns</strong><span>Critical-path delay</span></div></div>
+        </article>
+        <article class="project-card project-featured">
+          <div class="project-topline"><span>06 / FINITE-STATE MACHINE</span><span class="project-mark">VENDING CONTROLLER</span></div>
+          <h3>FPGA-based soda vending-machine controller</h3>
+          <p>Developed a physical transaction controller with soda selection, quarter/dime/nickel/penny inputs, payment tracking, exact-payment acceptance, change calculation, insufficient-payment rejection, invalid multi-selection handling, a $10 payment limit, and lockout behavior. Used seven transaction and error states to manage the user interaction.</p>
+          <div class="metric-strip"><div><strong>152 LUTs</strong><span>Resource use</span></div><div><strong>314 FFs</strong><span>Sequential elements</span></div><div><strong>4.247 ns</strong><span>Critical-path delay</span></div><div><strong>235 MHz</strong><span>Reported max frequency</span></div></div>
+          <p class="fine-print">Timing report showed 5.751 ns worst negative slack, zero failing setup endpoints, and zero failing hold endpoints. Physical demonstration covered selection, coin acceptance, exact payment, change, coin rejection, insufficient payment, invalid selection, and lockout.</p>
+        </article>
+      </div>
+    </section>
+
+    <section class="section" id="embedded">
+      <div class="section-kicker">07 <span>/</span> EMBEDDED SYSTEMS & CONTROL HARDWARE</div>
+      <div class="section-title-row"><h2>Microcontrollers, sensors & actuation</h2><span class="section-note">ESP32 · ARDUINO-CLASS HARDWARE</span></div>
+      <div class="project-grid">
+        <article class="project-card project-featured">
+          <div class="project-topline"><span>EMBEDDED DESIGN PROJECT</span><span class="project-mark">ESP32</span></div>
+          <h3>Sensor and actuator integration</h3>
+          <p>Integrated servo motion, photoresistor-driven PWM behavior, touch-input toggling, and temperature-threshold logic on an ESP32-class platform. The project combines analog and digital sensor input, PWM output, actuator control, and real-time embedded logic.</p>
+          <div class="tag-row"><span>ESP32</span><span>Servo sweep</span><span>Photoresistor</span><span>PWM</span><span>Touch input</span><span>Temperature threshold</span></div>
+          <a class="text-link" href="https://drive.google.com/file/d/1XJx2rCvh6a-5slsBuqLGANkHmuWsA9av/view?usp=drivesdk" target="_blank" rel="noopener noreferrer">Watch the embedded design project video <b>↗</b></a>
+        </article>
+        <article class="project-card">
+          <div class="project-topline"><span>MICROCONTROLLER INTERFACES</span><span class="project-mark">DIGITAL I/O</span></div>
+          <h3>LED sequencing, servo & sensor input</h3>
+          <p>Implemented multi-LED output sequencing and servo actuation on breadboarded microcontroller hardware. Built a 4 × 4 matrix keypad interface and verified key presses through the serial monitor. Integrated a PIR motion sensor with LED response and serial “Motion detected!” feedback.</p>
+          <div class="tag-row"><span>LEDs</span><span>Servo</span><span>4 × 4 keypad</span><span>PIR</span><span>Serial debugging</span></div>
+        </article>
+        <article class="project-card">
+          <div class="project-topline"><span>MOTOR CONTROL</span><span class="project-mark">STEPPER</span></div>
+          <h3>Stepper-motor driver integration</h3>
+          <p>Built and tested a microcontroller-controlled stepper-motor setup using a dedicated driver module between the controller and motor. The recorded test documents the wired motor/driver/controller system during actuation.</p>
+          <p class="fine-print">The available evidence does not establish the exact motor model, stepping mode, commanded angle, or control algorithm, so those details are intentionally not claimed.</p>
+        </article>
+        <article class="project-card">
+          <div class="project-topline"><span>SENSOR DATA ACQUISITION</span><span class="project-mark">ANALOG INPUT</span></div>
+          <h3>Photoresistor sensing & serial plotting</h3>
+          <p>Built a photoresistor sensing circuit with passive components, an Arduino Nano, and LED output. Captured live sensor readings through the serial interface and viewed changing signal behavior as numeric data and a time-varying serial plot.</p>
+        </article>
+      </div>
+      <div class="video-library compact-library">
+        <div><p class="small-label">MICROCONTROLLER VIDEO EVIDENCE</p><p class="muted">Original hardware demonstrations from the control and embedded labs.</p></div>
         <div class="video-links">
           <a href="https://drive.google.com/file/d/1pF7ylxZhW7vsvG4N0Wd2dK1NiuyJFRHf/view?usp=drivesdk" target="_blank" rel="noopener noreferrer">LED output sequencing <b>↗</b></a>
           <a href="https://drive.google.com/file/d/1rljpC3dKXTkTMbhSSMM88Fxv82GtTipv/view?usp=drivesdk" target="_blank" rel="noopener noreferrer">Additional LED control <b>↗</b></a>
@@ -280,9 +320,70 @@
           <a href="https://drive.google.com/file/d/19PzWgBsDZBtn9APuudO3XX5OhNNmlBfu/view?usp=drivesdk" target="_blank" rel="noopener noreferrer">Stepper-motor actuation <b>↗</b></a>
         </div>
       </div>
+    </section>
 
+    <section class="section" id="security">
+      <div class="section-kicker">08 <span>/</span> HARDWARE SECURITY</div>
+      <div class="section-title-row"><h2>Security at the hardware layer</h2><span class="section-note">THREAT MODELING · SIDE CHANNELS</span></div>
+      <div class="project-grid">
+        <article class="project-card">
+          <div class="project-topline"><span>RESEARCH / ARCHITECTURE</span><span class="project-mark">UAV SYSTEMS</span></div>
+          <h3>Side-channel-driven intrusion detection for mission-critical UAVs</h3>
+          <p>Co-developed a proposed hardware-security architecture that considers power consumption, electromagnetic emissions, and execution timing as physical leakage channels. Modeled attack scenarios include cryptographic key extraction, firmware manipulation, and signal spoofing.</p>
+          <p>The proposed pipeline combines sensing, data acquisition, feature extraction, threshold-based anomaly detection, machine-learning classification, and alert/response modules while considering real-time detection, low overhead, and detection accuracy.</p>
+          <div class="tag-row"><span>Side-channel analysis</span><span>Threat modeling</span><span>ML classification</span><span>UAV security</span></div>
+        </article>
+        <article class="project-card">
+          <div class="project-topline"><span>THREAT MODELING</span><span class="project-mark">AES HARDWARE</span></div>
+          <h3>AES hardware threat modeling</h3>
+          <p>Built a structured threat-model view of AES hardware using CWE, CAPEC, CVSS, CVE/NVD, and system-on-chip context. Connected hardware weaknesses to power analysis, timing leakage, fault injection, and hardware Trojans, then used severity and vulnerability frameworks to prioritize threats and mitigations.</p>
+          <div class="tag-row"><span>CWE</span><span>CAPEC</span><span>CVSS</span><span>CVE / NVD</span><span>SoC</span></div>
+        </article>
+      </div>
+    </section>
+
+    <section class="section" id="senior-design">
+      <div class="section-kicker">09 <span>/</span> SENIOR DESIGN · IN PROGRESS</div>
+      <div class="project-card senior-card">
+        <div class="project-topline"><span>WEARABLE ROBOTICS & ELECTROMECHANICAL SYSTEMS</span><span class="project-mark">GROUP 5 · LEAD</span></div>
+        <h3>Full-body exoskeleton for load reduction during lifting</h3>
+        <p>Group lead for a team developing a wearable full-body exoskeleton concept intended to reduce physical strain during lifting while preserving natural movement. The team measured an existing reference exoskeleton to inform the SolidWorks model.</p>
+        <div class="senior-columns">
+          <div><span class="small-label">MY FOCUS</span><p>Low-voltage sensor wiring and connection methods, including continuity, labeling, sensor placement, and cable protection.</p></div>
+          <div><span class="small-label">PROJECT WORK</span><p>Reference-hardware measurements, SolidWorks modeling, sensor integration planning, and preparation for the design demonstration.</p></div>
+        </div>
+        <p class="fine-print">Project is ongoing; motor and transmission selection and final integrated prototype performance are not presented as completed results.</p>
+      </div>
+    </section>
+
+    <section class="section evidence-section" id="evidence">
+      <div class="section-kicker">10 <span>/</span> SELECTED VISUAL EVIDENCE</div>
+      <div class="section-title-row"><h2>Builds, waveforms & board tests</h2><span class="section-note">REAL PROJECT FIGURES</span></div>
+      <figure class="evidence-figure">
+        <img src="data:image/jpeg;base64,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" alt="Four-panel collage showing a wideband amplifier build and ADS response, an AM communications waveform, FPGA board implementation evidence, and microcontroller servo and stepper hardware." loading="lazy" />
+        <figcaption>Selected evidence from the analog electronics, communications, FPGA, and embedded hardware projects. The project write-ups distinguish simulation results from physical measurements.</figcaption>
+      </figure>
+      <div class="evidence-captions">
+        <span>01 · BJT hardware + ADS frequency response</span>
+        <span>02 · AM waveform measurement</span>
+        <span>03 · FPGA simulation + physical board evidence</span>
+        <span>04 · Servo and stepper actuator hardware</span>
+      </div>
+    </section>
+
+    <section class="section" id="demos">
+      <div class="section-kicker">11 <span>/</span> VIDEO DEMONSTRATIONS</div>
+      <div class="section-title-row"><h2>Watch the systems operate</h2><span class="section-note">DRIVE-HOSTED PROJECT DEMOS</span></div>
+      <div class="video-grid">
+        <a class="video-card video-featured" href="https://drive.google.com/file/d/1XJx2rCvh6a-5slsBuqLGANkHmuWsA9av/view?usp=drivesdk" target="_blank" rel="noopener noreferrer">
+          <span class="play-icon">▶</span><span class="video-meta">00:48 · EMBEDDED SYSTEMS</span><strong>ESP32 Embedded Design Project</strong><span class="video-description">Sensor inputs, servo actuation, PWM behavior, and status response.</span><span class="video-cta">Open project video <b>↗</b></span>
+        </a>
+        <a class="video-card" href="https://drive.google.com/file/d/1CVlv1lIdKBy2j3zjKqV8IR9sLGwnEEWT/view?usp=drivesdk" target="_blank" rel="noopener noreferrer">
+          <span class="play-icon">▶</span><span class="video-meta">00:36 · FPGA</span><strong>Vending-Machine Controller</strong><span class="video-description">Soda selection, coin input, purchase/change behavior, invalid selection, and lockout.</span><span class="video-cta">Open project video <b>↗</b></span>
+        </a>
+      </div>
       <details class="source-footage">
-        <summary>Additional FPGA vending-machine source clips</summary>
+        <summary>Additional FPGA source footage (7 clips)</summary>
         <div class="source-links">
           <a href="https://drive.google.com/file/d/1EtOSnBnGEp4byuNNqzog0IqKczhnEpx5/view?usp=drivesdk" target="_blank" rel="noopener noreferrer">IMG_4557.MOV ↗</a>
           <a href="https://drive.google.com/file/d/1vZ6p6yMefZu1ybebggLbtG4-AQryQffd/view?usp=drivesdk" target="_blank" rel="noopener noreferrer">IMG_4558.MOV ↗</a>
@@ -295,49 +396,45 @@
       </details>
     </section>
 
-    <section id="skills" class="section skills-section">
-      <div class="section-kicker">05 <span>/</span> TECHNICAL TOOLKIT</div>
-      <div class="section-title-row"><h2>Skills & tools</h2><span class="section-note">SELECTED EXPERIENCE</span></div>
+    <section class="section" id="skills">
+      <div class="section-kicker">12 <span>/</span> TECHNICAL TOOLKIT</div>
+      <div class="section-title-row"><h2>Tools & technical areas</h2><span class="section-note">SUPPORTED BY PROJECT WORK</span></div>
       <div class="skills-grid">
-        <article class="skill-group"><span>01</span><h3>Programming & Data</h3><p>Python · NumPy · pandas · Matplotlib · scikit-learn · C/C++ · MATLAB</p></article>
-        <article class="skill-group"><span>02</span><h3>Circuit Design & Simulation</h3><p>Keysight ADS · PSpice · MATLAB/Simulink · Analog circuit analysis · Filters · Amplifiers</p></article>
-        <article class="skill-group"><span>03</span><h3>Digital & Embedded</h3><p>VHDL · Vivado · FPGA · ESP32 · Microcontrollers · PWM · Sensor and actuator interfaces</p></article>
-        <article class="skill-group"><span>04</span><h3>Hardware & Test</h3><p>Oscilloscopes · Function generators · DMMs · Breadboarding · Power supplies · Analog Discovery</p></article>
-        <article class="skill-group"><span>05</span><h3>Communications & Signal Processing</h3><p>AM · DSB-SC · SSB · FM · PLL · Frequency response · Spectrum analysis</p></article>
-        <article class="skill-group"><span>06</span><h3>Security & Engineering</h3><p>Hardware threat modeling · CWE · CAPEC · CVSS · CVE/NVD · SolidWorks · Git/GitHub</p></article>
+        <article class="skill-group"><span>01</span><h3>Programming & data</h3><p>Python · NumPy · pandas · Matplotlib · scikit-learn · C/C++ · MATLAB</p></article>
+        <article class="skill-group"><span>02</span><h3>Circuit design & simulation</h3><p>Keysight ADS · PSpice · MATLAB/Simulink · Analog circuit analysis · Filters · Amplifiers</p></article>
+        <article class="skill-group"><span>03</span><h3>Digital & embedded</h3><p>VHDL · Vivado · FPGA · ESP32 · Arduino-class microcontrollers · PWM · Sensor and actuator interfaces</p></article>
+        <article class="skill-group"><span>04</span><h3>Communications & signal processing</h3><p>AM · DSB-SC · SSB · FM · PLL · VCO calibration · Spectrum analysis · Signal recovery</p></article>
+        <article class="skill-group"><span>05</span><h3>Laboratory & test</h3><p>Oscilloscopes · Function generators · DMMs · Breadboarding · Power supplies · Analog Discovery / WaveForms · TIMS · PicoScope</p></article>
+        <article class="skill-group"><span>06</span><h3>Security & engineering tools</h3><p>CWE · CAPEC · CVSS · CVE/NVD · Side-channel threat modeling · SolidWorks · Git/GitHub</p></article>
       </div>
     </section>
 
-    <section id="education" class="section education-section">
-      <div class="section-kicker">06 <span>/</span> EDUCATION & LEADERSHIP</div>
+    <section class="section education-section" id="education">
+      <div class="section-kicker">13 <span>/</span> EDUCATION & LEADERSHIP</div>
       <div class="education-grid">
         <div class="education-main">
           <p class="small-label">FLORIDA ATLANTIC UNIVERSITY · BOCA RATON, FL</p>
           <h2>B.S. Electrical Engineering</h2>
           <div class="education-facts"><span>Expected May 2027</span><span>GPA 3.762 / 4.00</span></div>
-          <p class="muted">Relevant coursework: Electronics I & II, Circuit Analysis, Signal Processing, Control Systems, Probability & Stochastic Processes.</p>
+          <div class="degree-list">
+            <div><span class="degree-label">MINOR</span><strong>Computer Science</strong><span class="degree-status">In progress</span></div>
+            <div><span class="degree-label">4+1 GRADUATE PATHWAY</span><strong>M.S. Artificial Intelligence</strong><span class="degree-status">Expected May 2028</span></div>
+          </div>
+          <p class="muted">Relevant coursework: Electronics I & II, Circuit Analysis, Communications Systems, Signal Processing, Control Systems, Probability & Stochastic Processes, Embedded Systems, and Hardware Security.</p>
         </div>
         <div class="leadership">
           <p class="small-label">LEADERSHIP</p>
           <h3>Sigma Delta Tau</h3>
-          <p>Vice President of New Member Experience</p>
-          <h3>Women in Engineering & Computer Science</h3>
-          <p>Member</p>
+          <p>Vice President of New Member Experience · February 2024 – January 2025</p>
+          <p>Member · August 2023 – Present</p>
         </div>
       </div>
     </section>
   </main>
 
   <footer>
-    <div>
-      <p class="footer-name">Natalia Humbert<span>.</span></p>
-      <p class="footer-caption">Electrical Engineering · Embedded Systems · Intelligent Hardware</p>
-    </div>
-    <div class="footer-links">
-      <a href="mailto:nataliahumbert39@gmail.com">Email ↗</a>
-      <a href="https://github.com/NataliaHumbert" target="_blank" rel="noopener noreferrer">GitHub ↗</a>
-      <a href="#top">Back to top ↑</a>
-    </div>
+    <div><p class="footer-name">Natalia Humbert<span>.</span></p><p class="footer-caption">Electrical Engineering · Embedded Systems · Intelligent Hardware</p></div>
+    <div class="footer-links"><a href="mailto:nataliahumbert39@gmail.com">Email ↗</a><a href="https://github.com/NataliaHumbert" target="_blank" rel="noopener noreferrer">GitHub ↗</a><a href="#top">Back to top ↑</a></div>
   </footer>
 </body>
 </html>
