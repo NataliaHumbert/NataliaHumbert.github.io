@@ -209,3 +209,33 @@ footer { min-height: 150px; padding: 36px 0; border-top: 1px solid var(--line); 
 @media(max-width:1000px){.evidence-grid{grid-template-columns:repeat(3,minmax(0,1fr));}}
 @media(max-width:760px){.evidence-grid{grid-template-columns:repeat(2,minmax(0,1fr));}}
 @media(max-width:420px){.evidence-grid{grid-template-columns:1fr;}}
+
+.lab-case-list{display:grid;gap:22px;}
+.lab-case-study{padding:30px;border:1px solid var(--line);border-radius:14px;background:linear-gradient(135deg,#111f2e,#0e1925);}
+.lab-case-head{display:flex;justify-content:space-between;align-items:flex-start;gap:20px;padding-bottom:19px;border-bottom:1px solid var(--line);}
+.lab-case-head .small-label{margin:0 0 6px;}
+.lab-case-head h3{margin:0;font-size:1.55rem;line-height:1.18;letter-spacing:-.035em;}
+.lab-badge{flex:none;padding:6px 9px;border:1px solid rgba(101,199,211,.35);border-radius:5px;color:var(--accent-strong);font-size:.65rem;font-weight:700;letter-spacing:.1em;}
+.lab-case-body{display:grid;grid-template-columns:minmax(0,1.05fr) minmax(430px,.95fr);gap:28px;align-items:start;padding-top:22px;}
+.lab-copy>p:first-child{font-size:.96rem;color:#c2ccd6;}
+.lab-facts{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:9px;margin-top:16px;}
+.lab-facts div{padding:13px;border:1px solid var(--line);border-radius:7px;background:rgba(255,255,255,.018);}
+.lab-facts strong{display:block;margin-bottom:5px;color:var(--text);font-size:.77rem;}
+.lab-facts span{display:block;color:var(--muted);font-size:.72rem;line-height:1.45;}
+.lab-board-link,.inline-lab-figure{display:block;overflow:hidden;border:1px solid var(--line);border-radius:10px;background:#08111c;transition:border-color .18s ease,transform .18s ease;}
+.lab-board-link:hover,.inline-lab-figure:hover{border-color:rgba(101,199,211,.55);transform:translateY(-2px);}
+.lab-board-link img,.inline-lab-figure img{display:block;width:100%;height:auto;}
+.lab-board-link span,.inline-lab-figure span{display:block;padding:9px 12px;color:var(--accent-strong);font-size:.72rem;font-weight:700;background:#101c29;}
+.inline-lab-figure{margin-top:18px;}
+#communications .project-card{grid-column:span 2;}
+#communications .inline-lab-figure img{max-height:560px;object-fit:contain;}
+@media(max-width:1000px){
+ .lab-case-body{grid-template-columns:1fr;}
+ .lab-board-link{max-width:760px;}
+}
+@media(max-width:760px){
+ .lab-case-study{padding:22px;}
+ .lab-case-head{flex-direction:column;gap:10px;}
+ .lab-facts{grid-template-columns:1fr;}
+ #communications .project-card{grid-column:auto;}
+}
