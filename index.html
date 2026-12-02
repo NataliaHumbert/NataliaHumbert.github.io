@@ -97,7 +97,7 @@
         <article><strong>707.85 kHz</strong><span>Measured bandwidth of a physically built wideband BJT amplifier</span></article>
         <article><strong>R² ≈ 0.9998</strong><span>Pulse-width/DC-output calibration for FM demodulation</span></article>
       </div>
-      <p class="method-note">Results are labeled by method—analytical, simulated, or measured—throughout the project descriptions below.</p>
+      <p class="method-note">The figures are supporting evidence, not the whole story. Each project below explains the engineering problem, what I designed or built, how I tested it, and what the system is meant to do. Results are labeled by method—analytical, simulated, or measured—so a reader can distinguish a calculation from a simulation or a physical measurement.</p>
     </section>
 
     <section class="section" id="analog">
@@ -114,7 +114,8 @@
         <div class="case-copy">
           <div class="project-topline"><span>LAB 3 / OPERATIONAL AMPLIFIERS</span><span class="project-mark">µA741</span></div>
           <h3>Comparator, amplifier chain & square-wave generator</h3>
-          <p>Built four different µA741 configurations to show how the same device can compare, invert, amplify, and self-oscillate. The lab included a voltage comparator, an inverting amplifier, a two-stage non-inverting amplifier, and an op-amp relaxation oscillator.</p>
+          <p>Built four different µA741 configurations to show how the same device can compare, invert, amplify, and self-oscillate. The lab included a voltage comparator, an inverting amplifier, a two-stage non-inverting amplifier, and an op-amp relaxation oscillator.
+          <p><strong>How it works:</strong> I used the oscilloscope to check each circuit's actual behavior rather than treating the schematic as the result. The comparator switches its output when the input crosses a reference voltage; the amplifier stages scale or invert a signal; and the oscillator uses feedback and capacitor charging/discharging to create a repeating square wave.</p></p>
           <ul class="case-points">
             <li>Comparator behavior was tested at <b>Vref = 0 V, 2 V, and 3.5 V</b> to verify threshold-dependent switching.</li>
             <li>The two-stage non-inverting amplifier split the target gain of <b>63 V/V</b> into two cascaded gain stages.</li>
@@ -132,7 +133,8 @@
         <div class="case-copy">
           <div class="project-topline"><span>LAB 4 / DIODE CIRCUITS</span><span class="project-mark">RECTIFICATION</span></div>
           <h3>Voltage doubling, limiting & AC-to-DC conversion</h3>
-          <p>Characterized real diode behavior and then used the devices in practical signal- and power-conditioning circuits: a voltage doubler, limiter, LED circuit, half-wave rectifier, and full-wave rectifier with smoothing capacitors.</p>
+          <p>Characterized real diode behavior and then used the devices in practical signal- and power-conditioning circuits: a voltage doubler, limiter, LED circuit, half-wave rectifier, and full-wave rectifier with smoothing capacitors.
+          <p><strong>How it works:</strong> I compared the input and output waveforms to see what each circuit did to the signal. The doubler stacks capacitor-charged voltage peaks, the limiter clips portions of a waveform above or below set levels, and the rectifiers convert AC into one-directional output; the smoothing capacitor reduces the remaining ripple.</p></p>
           <ul class="case-points">
             <li>The voltage doubler produced <b>19.03 V</b> open-circuit and <b>7.67 V</b> with a 330 Ω load, demonstrating load regulation.</li>
             <li>The limiter reduced an approximately <b>10.4 Vpp</b> input to <b>1.14 Vpp</b>, clipping near +0.580 V and −0.560 V.</li>
@@ -150,7 +152,8 @@
         <div class="case-copy">
           <div class="project-topline"><span>LAB 5 / TRANSISTORS</span><span class="project-mark">BJT + CMOS</span></div>
           <h3>Two-stage BJT amplifier & CMOS ring oscillator</h3>
-          <p>Moved from device properties into a complete transistor signal path: a common-emitter gain stage feeding a common-collector buffer, followed by a separate three-stage CMOS ring-oscillator build using a CD4007 array.</p>
+          <p>Moved from device properties into a complete transistor signal path: a common-emitter gain stage feeding a common-collector buffer, followed by a separate three-stage CMOS ring-oscillator build using a CD4007 array.
+          <p><strong>How it works:</strong> The common-emitter stage provides most of the voltage gain, while the common-collector stage acts as a buffer so the load has less effect on the amplifier. In the CMOS build, three inverter stages are connected in a loop; propagation delay around that loop sustains an oscillation that can be measured at the output.</p></p>
           <ul class="case-points">
             <li>Measured midband gain was <b>38.12 dB at 5 kHz</b>.</li>
             <li>At <b>5.3 MHz</b>, gain fell to <b>29.43 dB</b>, showing the amplifier's high-frequency limitation.</li>
@@ -170,7 +173,8 @@
         <div class="case-copy">
           <div class="project-topline"><span>ADS HW1 / YIELD ANALYSIS</span><span class="project-mark">CE + CC</span></div>
           <h3>Turning a nominal amplifier into a robust design</h3>
-          <p>The original common-emitter amplifier met its nominal electrical targets but failed under component/load variation. I added a common-collector buffer to isolate the gain stage from the external load and reran the tolerance analysis.</p>
+          <p>The original common-emitter amplifier met its nominal electrical targets but failed under component/load variation. I added a common-collector buffer to isolate the gain stage from the external load and reran the tolerance analysis.
+          <p><strong>How it works:</strong> I compared the original and buffered designs using ADS Monte Carlo analysis, which varies component values across randomized trials. Here, yield means the percentage of trials that still met the design requirements—not a measured manufacturing yield. The buffer improves impedance matching: it can supply load current without forcing the high-gain stage to drive the load directly.</p></p>
           <div class="result-row"><div><strong>0%</strong><span>CE-only yield</span></div><div><strong>69%</strong><span>Buffered yield</span></div><div><strong>71.357 V/V</strong><span>Gain near 5 kHz</span></div></div>
           <p class="fine-print">100 randomized trials were used for the yield comparison. The buffer preserved the intended gain while reducing sensitivity to load-resistance variation.</p>
         </div>
@@ -185,7 +189,8 @@
         <div class="case-copy">
           <div class="project-topline"><span>ADS HW2 / DIFFERENTIAL AMPLIFIER</span><span class="project-mark">ACTIVE LOADS</span></div>
           <h3>High-gain BJT differential amplifier</h3>
-          <p>Analyzed and simulated a BJT differential amplifier using current mirrors, active loads, and a Widlar current source. Analytical bias predictions were checked against ADS harmonic-balance results before differential and common-mode performance were evaluated.</p>
+          <p>Analyzed and simulated a BJT differential amplifier using current mirrors, active loads, and a Widlar current source. Analytical bias predictions were checked against ADS harmonic-balance results before differential and common-mode performance were evaluated.
+          <p><strong>How it works:</strong> A differential amplifier is designed to respond to the voltage difference between two inputs while rejecting a signal that appears equally on both. The transistor pair steers current according to that difference; the current-mirror active load converts the changing currents into a larger voltage signal, and the Widlar source establishes the bias current. I tested both differential and common-mode inputs to see how well the circuit separated the wanted signal from shared interference.</p></p>
           <div class="result-row"><div><strong>752 V/V</strong><span>Differential gain</span></div><div><strong>2.02 MΩ</strong><span>Input resistance</span></div><div><strong>0.00175 V/V</strong><span>Common-mode gain</span></div></div>
           <p class="fine-print">A 4 V common-mode input produced only about 7 mV at the output, while a 1 mV differential input produced approximately 0.752 V.</p>
         </div>
@@ -200,7 +205,8 @@
         <div class="case-copy">
           <div class="project-topline"><span>ADS HW3 / CASCODE OPTIMIZATION</span><span class="project-mark">MILLER EFFECT</span></div>
           <h3>More than doubling stage bandwidth with a cascode</h3>
-          <p>Reworked the second differential stage of a four-stage op-amp into a cascode configuration to reduce Miller-effect limitations, then reintegrated the stage and quantified what happened to the full amplifier.</p>
+          <p>Reworked the second differential stage of a four-stage op-amp into a cascode configuration to reduce Miller-effect limitations, then reintegrated the stage and quantified what happened to the full amplifier.
+          <p><strong>How it works:</strong> In the original stage, transistor voltage gain feeds back through internal capacitance and limits high-frequency response (the Miller effect). The cascode holds the lower transistor's collector voltage more nearly constant, reducing that effect. I compared the stage's frequency response before and after the change, then repeated the measurement with the modified stage inside the complete amplifier.</p></p>
           <div class="result-row"><div><strong>10.13 → 21.45 MHz</strong><span>Stage-2 bandwidth</span></div><div><strong>136.2 → 349.0 kHz</strong><span>Overall bandwidth</span></div><div><strong>79.528 dB</strong><span>Final overall gain</span></div></div>
           <p class="fine-print">The isolated stage improved by 111.75%; the complete amplifier improved bandwidth by 156.2% while preserving nearly the same gain. Final output offset was approximately 2.03 mV.</p>
         </div>
@@ -217,7 +223,8 @@
         <div class="case-copy">
           <div class="project-topline"><span>ADS HW4 / FEEDBACK STABILITY</span><span class="project-mark">DOMINANT-POLE COMPENSATION</span></div>
           <h3>Diagnosing instability and designing compensation</h3>
-          <p>A five-stage amplifier exceeded the open-loop gain requirement but became unstable when the feedback network was applied. I used crossover frequency and phase response to predict the instability, verified sustained oscillation in transient simulation, then designed dominant-pole compensation.</p>
+          <p>A five-stage amplifier exceeded the open-loop gain requirement but became unstable when the feedback network was applied. I used crossover frequency and phase response to predict the instability, verified sustained oscillation in transient simulation, then designed dominant-pole compensation.
+          <p><strong>How it works:</strong> Negative feedback improves accuracy only when the loop remains stable. If the loop accumulates too much phase shift near the frequency where its gain reaches unity, the feedback can reinforce rather than correct the output and cause oscillation. I added a compensation capacitor to make one pole dominate, lowering crossover frequency and increasing phase margin so the closed-loop output settles instead of continuing to oscillate.</p></p>
           <div class="result-row"><div><strong>−177.144°</strong><span>Initial phase margin</span></div><div><strong>17.13 µF</strong><span>Compensation capacitor</span></div><div><strong>63.451°</strong><span>Compensated phase margin</span></div><div><strong>114.8 kHz</strong><span>Closed-loop bandwidth</span></div></div>
           <p class="fine-print">Crossover shifted from 26.44 MHz to 76.64 kHz. The compensated closed-loop amplifier achieved 20 V/V gain and a damped transient response that settled without sustained oscillation.</p>
         </div>
@@ -236,7 +243,8 @@
         <div class="case-copy">
           <div class="project-topline"><span>LAB 1 / WIDEBAND AMPLIFIER</span><span class="project-mark">2N3904</span></div>
           <h3>DC-coupled high-gain BJT amplifier</h3>
-          <p>Simulated and physically built a two-stage DC-coupled wideband amplifier, then verified DC bias, transient gain, and frequency response. A noisy/unstable measurement setup required debugging before the final network-analyzer sweep could be trusted.</p>
+          <p>Simulated and physically built a two-stage DC-coupled wideband amplifier, then verified DC bias, transient gain, and frequency response. A noisy/unstable measurement setup required debugging before the final network-analyzer sweep could be trusted.
+          <p><strong>How it works:</strong> Because the stages are DC-coupled, the first stage's bias point directly affects the operating point of the second; I checked the transistor DC voltages before evaluating the AC signal path. I then compared the simulated and measured gain and swept frequency to identify the range over which the amplifier could reproduce a signal effectively. Debugging the measurement setup was part of validating the result, not just collecting a plot.</p></p>
           <div class="result-row"><div><strong>1,107 V/V</strong><span>Measured gain</span></div><div><strong>1,240 V/V</strong><span>ADS gain</span></div><div><strong>154.35 Hz</strong><span>Lower cutoff</span></div><div><strong>708 kHz</strong><span>Upper cutoff</span></div></div>
           <p class="fine-print">Final measured bandwidth was approximately 707.85 kHz. The stabilized sweep used a changed excitation point and a 330 Ω series resistor.</p>
         </div>
@@ -247,7 +255,8 @@
         <div class="case-copy">
           <div class="project-topline"><span>LAB 2 / ACTIVE FILTER</span><span class="project-mark">SALLEN–KEY</span></div>
           <h3>Fourth-order active band-pass filter</h3>
-          <p>Built a cascaded two-stage Sallen-Key active band-pass filter using µA741 op-amps and compared the physical passband against the ADS design.</p>
+          <p>Built a cascaded two-stage Sallen-Key active band-pass filter using µA741 op-amps and compared the physical passband against the ADS design.
+          <p><strong>How it works:</strong> Each Sallen-Key stage shapes the frequency response around its cutoff frequencies. Cascading the two sections creates a fourth-order filter: frequencies that are too low or too high are attenuated, while a band around the center frequency is passed and amplified. I used the network analyzer to locate the passband and compare its center and peak gain with the ADS prediction.</p></p>
           <div class="result-row"><div><strong>15.05 kHz</strong><span>ADS center</span></div><div><strong>≈15 kHz</strong><span>Measured center</span></div><div><strong>21.28 dB</strong><span>Measured peak gain</span></div><div><strong>15.94 kHz</strong><span>Measured bandwidth</span></div></div>
           <p class="fine-print">Experimental cutoffs were approximately 9.245 kHz and 25.18 kHz. ADS predicted 21.726 dB peak gain, showing close agreement at the passband center.</p>
         </div>
@@ -258,7 +267,8 @@
         <div class="case-copy">
           <div class="project-topline"><span>LAB 3 / OSCILLATOR & CLASS C</span><span class="project-mark">RF / SPECTRUM</span></div>
           <h3>Colpitts oscillator, Class C amplifier & harmonics</h3>
-          <p>Simulated and built a transistor-based Colpitts oscillator followed by a Class C amplifier. The project tied resonance and positive feedback to time-domain oscillation, then used frequency-domain measurements to examine nonlinear harmonic generation.</p>
+          <p>Simulated and built a transistor-based Colpitts oscillator followed by a Class C amplifier. The project tied resonance and positive feedback to time-domain oscillation, then used frequency-domain measurements to examine nonlinear harmonic generation.
+          <p><strong>How it works:</strong> The Colpitts oscillator uses an LC resonant tank and a capacitive feedback divider to sustain a signal near its resonant frequency. The Class C transistor stage conducts for less than half of each input cycle, making it efficient for RF amplification but producing harmonics. I used the oscilloscope to inspect the waveform and the spectrum analyzer to identify the fundamental and its harmonics.</p></p>
           <div class="result-row"><div><strong>2.251 MHz</strong><span>Theoretical</span></div><div><strong>2.233 MHz</strong><span>ADS</span></div><div><strong>2.2424 MHz</strong><span>Measured fundamental</span></div></div>
           <p class="fine-print">The measured fundamental was only about 0.38% from theory. Harmonics were observed near 4.4836, 6.7261, and 8.9685 MHz.</p>
         </div>
@@ -288,7 +298,8 @@
         <div class="case-copy">
           <div class="project-topline"><span>LAB 1 / AM</span><span class="project-mark">ENVELOPE DETECTION</span></div>
           <h3>Conventional AM, modulation index & diode detection</h3>
-          <p>Generated conventional amplitude modulation using a 100 kHz carrier, varied the DC bias to produce under-modulation, 100% modulation, and over-modulation, then recovered the message with an envelope/diode detector.</p>
+          <p>Generated conventional amplitude modulation using a 100 kHz carrier, varied the DC bias to produce under-modulation, 100% modulation, and over-modulation, then recovered the message with an envelope/diode detector.
+          <p><strong>How it works:</strong> AM carries information by changing the carrier's amplitude in step with the message signal. I adjusted the modulator bias to control the modulation depth, then checked the envelope and spectrum to see how the message appeared in the carrier and sidebands. The diode detector follows the envelope, and its low-pass behavior removes most of the high-frequency carrier so the original message can be recovered.</p></p>
           <ul class="case-points">
             <li>The 100% modulation case was verified with <b>P = 5.23 V</b> and <b>Q = 0 V</b>.</li>
             <li>A nominal 60% setup measured approximately <b>61.4% modulation</b>.</li>
@@ -306,7 +317,8 @@
         <div class="case-copy">
           <div class="project-topline"><span>LAB 2 / DSB-SC</span><span class="project-mark">COHERENT DEMODULATION</span></div>
           <h3>Suppressed-carrier generation & product demodulation</h3>
-          <p>Generated a double-sideband suppressed-carrier signal by multiplying the message and carrier, verified the suppressed-carrier spectrum, then recovered the message through coherent product demodulation and low-pass filtering.</p>
+          <p>Generated a double-sideband suppressed-carrier signal by multiplying the message and carrier, verified the suppressed-carrier spectrum, then recovered the message through coherent product demodulation and low-pass filtering.
+          <p><strong>How it works:</strong> Unlike conventional AM, DSB-SC suppresses the carrier and places the information in the two sidebands, which makes power use more efficient but requires a synchronized carrier at the receiver. I multiplied the received signal by a locally generated carrier reference and low-pass filtered the product to recover the message.</p></p>
           <div class="result-row"><div><strong>98 kHz</strong><span>Lower sideband</span></div><div><strong>100 kHz</strong><span>Carrier reference</span></div><div><strong>102 kHz</strong><span>Upper sideband</span></div></div>
           <p class="fine-print">The recovered signal retained approximately the original message frequency and shape. A higher message-frequency case was also tested to show the resulting change in sideband spacing.</p>
         </div>
@@ -320,7 +332,8 @@
         <div class="case-copy">
           <div class="project-topline"><span>LAB 3 / SSB</span><span class="project-mark">PHASING METHOD</span></div>
           <h3>Single-sideband transmitter & receiver</h3>
-          <p>Built a phasing-method SSB system using quadrature phase splitting, multipliers, gain/phase balancing, signal addition, and receiver-side filtering. The two paths were tuned until the unwanted sideband could be suppressed.</p>
+          <p>Built a phasing-method SSB system using quadrature phase splitting, multipliers, gain/phase balancing, signal addition, and receiver-side filtering. The two paths were tuned until the unwanted sideband could be suppressed.
+          <p><strong>How it works:</strong> The phasing method creates two versions of the message and carrier that are shifted by 90 degrees. When the paths are balanced and combined, one sideband reinforces while the other cancels. I adjusted amplitude and phase balance, checked the remaining sideband on the spectrum, and used the corresponding receiver path to recover the message.</p></p>
           <ul class="case-points">
             <li>Signal-path amplitudes were balanced to within roughly <b>1%</b> before phase adjustment.</li>
             <li>Both <b>lower-sideband and upper-sideband</b> operation were produced and verified spectrally.</li>
@@ -338,7 +351,8 @@
         <div class="case-copy">
           <div class="project-topline"><span>LAB 4 / FM GENERATION</span><span class="project-mark">VCO CALIBRATION</span></div>
           <h3>Voltage-controlled oscillator characterization & FM generation</h3>
-          <p>Characterized a VCO around a 100 kHz operating point before using the calibration to generate FM with controlled frequency deviation. Measurements were taken across multiple DC input levels and two VCO gain settings.</p>
+          <p>Characterized a VCO around a 100 kHz operating point before using the calibration to generate FM with controlled frequency deviation. Measurements were taken across multiple DC input levels and two VCO gain settings.
+          <p><strong>How it works:</strong> A voltage-controlled oscillator changes its output frequency in response to an input voltage. I first measured that voltage-to-frequency relationship so I could predict how much the carrier would shift for a given control signal; that calibration then made it possible to interpret the FM deviation and the changing spacing of its sidebands.</p></p>
           <div class="result-row"><div><strong>−3.7052 kHz/V</strong><span>Lower sensitivity</span></div><div><strong>−13.011 kHz/V</strong><span>Higher sensitivity</span></div><div><strong>0.9995 / 0.9992</strong><span>Linear-fit R²</span></div></div>
           <p class="fine-print">The calibration established the voltage-to-frequency relationship used to control deviation and interpret changes in FM sideband spacing as message frequency and deviation changed.</p>
         </div>
@@ -352,7 +366,8 @@
         <div class="case-copy">
           <div class="project-topline"><span>LAB 5 / FM DEMODULATION</span><span class="project-mark">PLL + ZERO CROSSING</span></div>
           <h3>Two independent FM recovery methods</h3>
-          <p>Implemented both a phase-locked-loop demodulator and a zero-crossing pulse-counting demodulator, then compared recovered message frequency, output amplitude, pulse-width calibration, and distortion behavior.</p>
+          <p>Implemented both a phase-locked-loop demodulator and a zero-crossing pulse-counting demodulator, then compared recovered message frequency, output amplitude, pulse-width calibration, and distortion behavior.
+          <p><strong>How it works:</strong> The PLL method locks an internal oscillator to the incoming FM signal; the control signal needed to keep it locked follows the message. The zero-crossing method detects the carrier's crossings and converts changes in instantaneous frequency into pulse measurements, which are calibrated into a recovered output. Comparing both methods showed how circuit choice and pulse settings affect accuracy and distortion.</p></p>
           <div class="result-row"><div><strong>256.5 Hz</strong><span>PLL original = recovered</span></div><div><strong>246.9 → 246.6 Hz</strong><span>Zero-crossing recovery</span></div><div><strong>0.12%</strong><span>Frequency difference</span></div><div><strong>33.53 mV/kHz</strong><span>Measured sensitivity</span></div></div>
           <p class="fine-print">Pulse width versus DC output was nearly linear with <b>R² ≈ 0.9998</b>. Increasing pulse width improved recovered amplitude until large deviations caused pulse overlap and distortion.</p>
         </div>
@@ -366,42 +381,49 @@
     <section class="section" id="digital">
       <div class="section-kicker">06 <span>/</span> FPGA & DIGITAL SYSTEMS</div>
       <div class="section-title-row"><h2>RTL, logic design & board verification</h2><span class="section-note">VHDL · VIVADO · NEXYS A7</span></div>
-      <p class="section-intro">Implemented, simulated, and physically demonstrated sequential and combinational digital designs. The work includes testbench development, RTL review, resource utilization, timing analysis, and switch/LED or display-level verification on FPGA hardware.</p>
+      <p class="section-intro">Implemented, simulated, and physically demonstrated sequential and combinational digital designs. The work includes testbench development, RTL review, resource utilization, timing analysis, and switch/LED or display-level verification on FPGA hardware.
+          <p><strong>How it works:</strong> The projects build from basic clocked storage and Boolean comparison to addressable memory, arithmetic datapaths, and a multi-state controller. I wrote the behavior in VHDL, checked it in simulation, reviewed synthesis and timing reports, and used the Nexys A7 board to confirm that the programmed logic behaved as intended.</p></p>
       <div class="project-grid">
         <article class="project-card">
           <div class="project-topline"><span>01 / SEQUENTIAL LOGIC</span><span class="project-mark">PIPELINE</span></div>
           <h3>Two-bit synchronous pipeline register</h3>
-          <p>Implemented two cascaded 2-bit register stages. On each rising clock edge, the first stage captures the input while the output stage captures the previous value, creating a one-clock-edge pipeline delay.</p>
+          <p>Implemented two cascaded 2-bit register stages. On each rising clock edge, the first stage captures the input while the output stage captures the previous value, creating a one-clock-edge pipeline delay.
+          <p><strong>How it works:</strong> I described both stages as clocked VHDL registers and verified the sequence with input patterns. The circuit demonstrates how a pipeline separates work into clocked stages: data is not passed straight through, but advances one stage per active clock edge.</p></p>
           <div class="metric-strip"><div><strong>4</strong><span>Flip-flops</span></div><div><strong>0</strong><span>LUTs</span></div><div><strong>4</strong><span>Input patterns verified</span></div></div>
         </article>
         <article class="project-card">
           <div class="project-topline"><span>02 / COMBINATIONAL LOGIC</span><span class="project-mark">COMPARATOR</span></div>
           <h3>Two-bit equality comparator: four implementations</h3>
-          <p>Implemented equivalent if-then-else, when-else, Boolean-equation, and LUT-primitive versions. Compared two 2-bit buses and verified that all four outputs asserted when inputs matched.</p>
+          <p>Implemented equivalent if-then-else, when-else, Boolean-equation, and LUT-primitive versions. Compared two 2-bit buses and verified that all four outputs asserted when inputs matched.
+          <p><strong>How it works:</strong> An equality comparator answers a simple hardware question: are these two binary values identical? I expressed the same logic in four VHDL styles to compare coding approaches while checking that every implementation produced the same truth-table behavior.</p></p>
           <div class="metric-strip"><div><strong>3 LUTs</strong><span>Resource use</span></div><div><strong>8.993 ns</strong><span>Critical-path delay</span></div><div><strong>111.2 MHz</strong><span>Reported max frequency</span></div></div>
         </article>
         <article class="project-card">
           <div class="project-topline"><span>03 / STORAGE</span><span class="project-mark">REGISTER FILE</span></div>
           <h3>Eight-register, four-bit register file</h3>
-          <p>Designed an 8 × 4-bit addressable register file with a 3-bit address, 4-bit data input/output, clocked write behavior, and reset. Programmed the Nexys A7 board and demonstrated writes and reads across all eight addresses.</p>
+          <p>Designed an 8 × 4-bit addressable register file with a 3-bit address, 4-bit data input/output, clocked write behavior, and reset. Programmed the Nexys A7 board and demonstrated writes and reads across all eight addresses.
+          <p><strong>How it works:</strong> The register file is a small bank of eight words, each four bits wide. The address selects which word is accessed, while the clocked write operation stores new data in the selected location. This is the kind of storage structure used inside processors and digital controllers to hold working values.</p></p>
           <div class="metric-strip"><div><strong>8 × 4</strong><span>Storage array</span></div><div><strong>17 LUTs</strong><span>Resource use</span></div><div><strong>32 FFs</strong><span>Storage elements</span></div></div>
         </article>
         <article class="project-card">
           <div class="project-topline"><span>04 / ARITHMETIC & LOGIC</span><span class="project-mark">ALU</span></div>
           <h3>Six-bit multi-function ALU</h3>
-          <p>Designed an ALU with two 6-bit operands, a 4-bit operation selector, and a 6-bit result. Implemented 16 selectable operations spanning arithmetic, multiplication, logic, and shifting; verified 48 operation/output cases across three operand pairs.</p>
+          <p>Designed an ALU with two 6-bit operands, a 4-bit operation selector, and a 6-bit result. Implemented 16 selectable operations spanning arithmetic, multiplication, logic, and shifting; verified 48 operation/output cases across three operand pairs.
+          <p><strong>How it works:</strong> The operation selector tells the ALU which function to perform on the two input values. I built the functions as combinational logic, so the selected result is produced from the current operands without storing state in flip-flops. Testing multiple operand pairs helped check both the operation selection and the arithmetic/logic results.</p></p>
           <div class="metric-strip"><div><strong>16</strong><span>Operation codes</span></div><div><strong>82 LUTs</strong><span>Resource use</span></div><div><strong>0 FFs</strong><span>Combinational design</span></div></div>
         </article>
         <article class="project-card">
           <div class="project-topline"><span>05 / ARITHMETIC</span><span class="project-mark">MULTIPLIER</span></div>
           <h3>Eight-bit binary multiplier</h3>
-          <p>Implemented and demonstrated an 8-bit × 8-bit multiplier. Physical test cases included 6 × 27 = 162, 224 × 24 = 5,376, and 255 × 255 = 65,025.</p>
+          <p>Implemented and demonstrated an 8-bit × 8-bit multiplier. Physical test cases included 6 × 27 = 162, 224 × 24 = 5,376, and 255 × 255 = 65,025.
+          <p><strong>How it works:</strong> The multiplier takes two binary values and produces their product in hardware. I verified representative cases in simulation and on the FPGA board, including small values and the maximum 8-bit operands, to check that the design handled both ordinary and boundary inputs.</p></p>
           <div class="metric-strip"><div><strong>87 LUTs</strong><span>Resource use</span></div><div><strong>32 FFs</strong><span>Sequential elements</span></div><div><strong>8.499 ns</strong><span>Critical-path delay</span></div></div>
         </article>
         <article class="project-card project-featured">
           <div class="project-topline"><span>06 / FINITE-STATE MACHINE</span><span class="project-mark">VENDING CONTROLLER</span></div>
           <h3>FPGA-based soda vending-machine controller</h3>
-          <p>Developed a physical transaction controller with soda selection, quarter/dime/nickel/penny inputs, payment tracking, exact-payment acceptance, change calculation, insufficient-payment rejection, invalid multi-selection handling, a $10 payment limit, and lockout behavior. Used seven transaction and error states to manage the user interaction.</p>
+          <p>Developed a physical transaction controller with soda selection, quarter/dime/nickel/penny inputs, payment tracking, exact-payment acceptance, change calculation, insufficient-payment rejection, invalid multi-selection handling, a $10 payment limit, and lockout behavior. Used seven transaction and error states to manage the user interaction.
+          <p><strong>How it works:</strong> I organized the controller as a finite-state machine (FSM), where the current state determines which inputs are accepted and what the machine does next. Coin inputs update the payment total; the selection and payment logic decide whether to wait, accept the transaction, return change, reject an invalid input, or lock the machine. This is a practical example of turning a written set of operating rules into deterministic digital hardware.</p></p>
           <div class="metric-strip"><div><strong>152 LUTs</strong><span>Resource use</span></div><div><strong>314 FFs</strong><span>Sequential elements</span></div><div><strong>4.247 ns</strong><span>Critical-path delay</span></div><div><strong>235 MHz</strong><span>Reported max frequency</span></div></div>
           <p class="fine-print">Timing report showed 5.751 ns worst negative slack, zero failing setup endpoints, and zero failing hold endpoints. Physical demonstration covered selection, coin acceptance, exact payment, change, coin rejection, insufficient payment, invalid selection, and lockout.</p>
         </article>
@@ -415,26 +437,30 @@
         <article class="project-card project-featured">
           <div class="project-topline"><span>EMBEDDED DESIGN PROJECT</span><span class="project-mark">ESP32</span></div>
           <h3>Sensor and actuator integration</h3>
-          <p>Integrated servo motion, photoresistor-driven PWM behavior, touch-input toggling, and temperature-threshold logic on an ESP32-class platform. The project combines analog and digital sensor input, PWM output, actuator control, and real-time embedded logic.</p>
+          <p>Integrated servo motion, photoresistor-driven PWM behavior, touch-input toggling, and temperature-threshold logic on an ESP32-class platform. The project combines analog and digital sensor input, PWM output, actuator control, and real-time embedded logic.
+          <p><strong>How it works:</strong> I brought several independent inputs and outputs together under one microcontroller program. The controller reads changing sensor values and touch input, evaluates the programmed conditions, and updates PWM or actuator outputs in response. The result is a small embedded system that senses its environment and reacts rather than simply running a fixed sequence.</p></p>
           <div class="tag-row"><span>ESP32</span><span>Servo sweep</span><span>Photoresistor</span><span>PWM</span><span>Touch input</span><span>Temperature threshold</span></div>
           <a class="text-link" href="#demos">Watch the embedded design project video <b>↓</b></a>
         </article>
         <article class="project-card">
           <div class="project-topline"><span>MICROCONTROLLER INTERFACES</span><span class="project-mark">DIGITAL I/O</span></div>
           <h3>LED sequencing, servo & sensor input</h3>
-          <p>Implemented multi-LED output sequencing and servo actuation on breadboarded microcontroller hardware. Built a 4 × 4 matrix keypad interface and verified key presses through the serial monitor. Integrated a PIR motion sensor with LED response and serial “Motion detected!” feedback.</p>
+          <p>Implemented multi-LED output sequencing and servo actuation on breadboarded microcontroller hardware. Built a 4 × 4 matrix keypad interface and verified key presses through the serial monitor. Integrated a PIR motion sensor with LED response and serial “Motion detected!” feedback.
+          <p><strong>How it works:</strong> These exercises cover both sides of a microcontroller interface. The LED and servo tasks use controller outputs to drive visible hardware behavior; the keypad and PIR tasks bring external inputs into the program so it can respond to a user's key press or detected movement. The serial monitor provided a simple way to confirm that the input events were being read.</p></p>
           <div class="tag-row"><span>LEDs</span><span>Servo</span><span>4 × 4 keypad</span><span>PIR</span><span>Serial debugging</span></div>
         </article>
         <article class="project-card">
           <div class="project-topline"><span>MOTOR CONTROL</span><span class="project-mark">STEPPER</span></div>
           <h3>Stepper-motor driver integration</h3>
-          <p>Built and tested a microcontroller-controlled stepper-motor setup using a dedicated driver module between the controller and motor. The recorded test documents the wired motor/driver/controller system during actuation.</p>
+          <p>Built and tested a microcontroller-controlled stepper-motor setup using a dedicated driver module between the controller and motor. The recorded test documents the wired motor/driver/controller system during actuation.
+          <p><strong>How it works:</strong> The microcontroller provides the control signals, while the driver handles the electrical switching needed to energize the motor's coils. This separation matters because a microcontroller pin cannot directly supply the current a motor needs. The setup demonstrates the interface between digital control logic and a physical electromechanical load.</p></p>
           <p class="fine-print">The available evidence does not establish the exact motor model, stepping mode, commanded angle, or control algorithm, so those details are intentionally not claimed.</p>
         </article>
         <article class="project-card">
           <div class="project-topline"><span>SENSOR DATA ACQUISITION</span><span class="project-mark">ANALOG INPUT</span></div>
           <h3>Photoresistor sensing & serial plotting</h3>
-          <p>Built a photoresistor sensing circuit with passive components, an Arduino Nano, and LED output. Captured live sensor readings through the serial interface and viewed changing signal behavior as numeric data and a time-varying serial plot.</p>
+          <p>Built a photoresistor sensing circuit with passive components, an Arduino Nano, and LED output. Captured live sensor readings through the serial interface and viewed changing signal behavior as numeric data and a time-varying serial plot.
+          <p><strong>How it works:</strong> A photoresistor changes resistance as the light level changes, producing a changing voltage that the microcontroller can read as an analog input. I monitored those readings over serial and used the plot to make the sensor's response visible over time, connecting a physical change in the environment to sampled digital data.</p></p>
         </article>
       </div>
       <div class="control-evidence">
@@ -482,14 +508,16 @@
         <article class="project-card">
           <div class="project-topline"><span>RESEARCH / ARCHITECTURE</span><span class="project-mark">UAV SYSTEMS</span></div>
           <h3>Side-channel-driven intrusion detection for mission-critical UAVs</h3>
-          <p>Co-developed a proposed hardware-security architecture that considers power consumption, electromagnetic emissions, and execution timing as physical leakage channels. Modeled attack scenarios include cryptographic key extraction, firmware manipulation, and signal spoofing.</p>
+          <p>Co-developed a proposed hardware-security architecture that considers power consumption, electromagnetic emissions, and execution timing as physical leakage channels. Modeled attack scenarios include cryptographic key extraction, firmware manipulation, and signal spoofing.
+          <p><strong>How it works:</strong> These side channels can reveal information about what hardware is doing even when the digital interface appears normal. The proposed system would collect power, electromagnetic, and timing measurements, extract useful features, and look for patterns associated with abnormal or malicious behavior. This is an architecture proposal and threat-analysis effort, not a completed deployed detector.</p></p>
           <p>The proposed pipeline combines sensing, data acquisition, feature extraction, threshold-based anomaly detection, machine-learning classification, and alert/response modules while considering real-time detection, low overhead, and detection accuracy.</p>
           <div class="tag-row"><span>Side-channel analysis</span><span>Threat modeling</span><span>ML classification</span><span>UAV security</span></div>
         </article>
         <article class="project-card">
           <div class="project-topline"><span>THREAT MODELING</span><span class="project-mark">AES HARDWARE</span></div>
           <h3>AES hardware threat modeling</h3>
-          <p>Built a structured threat-model view of AES hardware using CWE, CAPEC, CVSS, CVE/NVD, and system-on-chip context. Connected hardware weaknesses to power analysis, timing leakage, fault injection, and hardware Trojans, then used severity and vulnerability frameworks to prioritize threats and mitigations.</p>
+          <p>Built a structured threat-model view of AES hardware using CWE, CAPEC, CVSS, CVE/NVD, and system-on-chip context. Connected hardware weaknesses to power analysis, timing leakage, fault injection, and hardware Trojans, then used severity and vulnerability frameworks to prioritize threats and mitigations.
+          <p><strong>How it works:</strong> AES is a cryptographic algorithm, but its physical implementation can still expose secrets or be manipulated. I used weakness and attack taxonomies to connect specific implementation risks to realistic attack paths, then used vulnerability and severity references to organize which risks should be addressed first. The goal was to explain how a secure algorithm can still be undermined by insecure hardware.</p></p>
           <div class="tag-row"><span>CWE</span><span>CAPEC</span><span>CVSS</span><span>CVE / NVD</span><span>SoC</span></div>
         </article>
       </div>
@@ -500,7 +528,8 @@
       <div class="project-card senior-card">
         <div class="project-topline"><span>WEARABLE ROBOTICS & ELECTROMECHANICAL SYSTEMS</span><span class="project-mark">GROUP 5 · LEAD</span></div>
         <h3>Full-body exoskeleton for load reduction during lifting</h3>
-        <p>Group lead for a team developing a wearable full-body exoskeleton concept intended to reduce physical strain during lifting while preserving natural movement. The team measured an existing reference exoskeleton to inform the SolidWorks model.</p>
+        <p>Group lead for a team developing a wearable full-body exoskeleton concept intended to reduce physical strain during lifting while preserving natural movement. The team measured an existing reference exoskeleton to inform the SolidWorks model.
+          <p><strong>How it works:</strong> My work has focused on translating the reference hardware into useful design information: taking measurements for the SolidWorks model and planning low-voltage sensor wiring, including continuity, labeling, sensor placement, and cable protection. The design is still in progress, so the portfolio distinguishes completed planning/modeling work from prototype performance that has not yet been validated.</p></p>
         <div class="senior-columns">
           <div><span class="small-label">MY FOCUS</span><p>Low-voltage sensor wiring and connection methods, including continuity, labeling, sensor placement, and cable protection.</p></div>
           <div><span class="small-label">PROJECT WORK</span><p>Reference-hardware measurements, SolidWorks modeling, sensor integration planning, and preparation for the design demonstration.</p></div>
