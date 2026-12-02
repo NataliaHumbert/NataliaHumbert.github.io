@@ -88,7 +88,7 @@
 
     <section class="section highlights-section" id="projects">
       <div class="section-kicker">03 <span>/</span> SELECTED TECHNICAL RESULTS</div>
-      <h2>Numbers that tell the story.</h2>
+      <h2>Selected results, with the engineering behind them.</h2>
       <div class="highlight-grid">
         <article><strong>0% → 69%</strong><span>Simulated yield improvement after adding a common-collector buffer to a CE amplifier</span></article>
         <article><strong>+156.2%</strong><span>Overall bandwidth improvement after converting a differential stage to cascode</span></article>
@@ -276,13 +276,14 @@
       </article>
 
       <div class="subsection-heading subsection-gap"><span class="subsection-number">D</span><div><p class="small-label">ADDITIONAL PSPICE DESIGN WORK</p><h3>More circuit-design depth</h3></div></div>
+      <p class="section-intro">These smaller studies extend the same design process to signal scaling, filtering, biasing, and power conversion. The goal in each case was to predict how a circuit should behave, simulate the design, and check whether the result matched the intended function.</p>
       <div class="mini-project-grid">
-        <article><strong>Two-stage inverting amplifier</strong><span>Target +63 V/V overall gain; PSpice produced 62.965 V/V.</span></article>
-        <article><strong>Level-shifting amplifier</strong><span>Mapped ±3.5 V input to approximately −4 V to +7 V output.</span></article>
-        <article><strong>Active low-pass filter</strong><span>281.634 Hz simulated cutoff; approximately −43.936 dB gain at 45.749 kHz noise frequency.</span></article>
-        <article><strong>Three-stage signal conditioner</strong><span>Non-inverting gain, buffering, and inverting low-pass stages verified through transient simulation.</span></article>
-        <article><strong>Diode & Zener network</strong><span>Analytical node/current predictions closely matched PSpice device-model results.</span></article>
-        <article><strong>Rectifier filter design</strong><span>Half-wave and full-wave ripple of approximately 0.717 Vpp and 0.624 Vpp.</span></article>
+        <article><strong>Two-stage inverting amplifier</strong><span>Two cascaded inverting op-amp stages provide an overall positive gain. The simulated result was 62.965 V/V against a +63 V/V target.</span></article>
+        <article><strong>Level-shifting amplifier</strong><span>Combines signal scaling with a DC offset to move a bipolar input into a different output range, useful when a downstream circuit expects a shifted voltage window.</span></article>
+        <article><strong>Active low-pass filter</strong><span>Passes lower-frequency signal content while attenuating higher-frequency noise. The simulated cutoff was 281.634 Hz, with about −43.936 dB gain at the 45.749 kHz noise frequency.</span></article>
+        <article><strong>Three-stage signal conditioner</strong><span>Combines non-inverting gain, a buffer that isolates the stages, and an inverting low-pass filter to scale and clean a signal before it reaches a downstream circuit.</span></article>
+        <article><strong>Diode & Zener network</strong><span>Uses diode conduction and Zener breakdown to control node voltages and currents. I compared hand calculations with PSpice device-model results to check the predicted operating regions.</span></article>
+        <article><strong>Rectifier filter design</strong><span>Converts an AC input into a DC output, then uses a capacitor to smooth the remaining voltage ripple. Comparing half-wave and full-wave rectification showed how the circuit topology affects output smoothness.</span></article>
       </div>
     </section>
 
